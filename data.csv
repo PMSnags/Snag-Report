@@ -87,7 +87,8 @@
 39030,AUH,AAN0098,Class C,TI,TI - OTHERS,Equipment miner dusty. clean it,Kanwaljit Singh,MINOR,07/07/2025,07/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,Kanwaljit Singh
 41347,AUH,AAN0105,Class C,BATTERY,TEMPERATURE SENSOR,Battery sensor cable not installed,Kanwaljit Singh,MAJOR,14/07/2025,02/01/2026,Closed,CLOSED_UNIQUE,July-25,January-26,
 41349,AUH,AAN0105,Class C,SHELTER,SITE ID DAMAGED,Du Sticker damaged (Replaced),Kanwaljit Singh,MINOR,14/07/2025,14/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,Kanwaljeet Singh
-124236,AUH,AAN0107,Class C,BATTERY,TEMPERATURE SENSOR,Temperature sesnor cable missing ,Asmatullah Tahir Muhammad,MAJOR,21/07/2026,,Open,KEEP_OPEN,July-26,,
+159808,AUH,AAN0107,Class C,BATTERY,TEMPERATURE SENSOR,Temperature sesnor cable missing /fixed ,Asmatullah Tahir Muhammad,MAJOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Asmatullah Tahir Muhammad
+159809,AUH,AAN0107,Class C,EXTERNAL ALARMS,NOT WORKING,Alarm Not Reporting need soft Reset frm back end office ,Asmatullah Tahir Muhammad,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 157895,AUH,AAN0111,Class C,BATTERY,TEMPERATURE SENSOR,Temperature sensor   Cables Are Missing /fixed ,Asmatullah Tahir Muhammad,MAJOR,24/11/2026,24/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Asmatullah Tahir Muhammad
 70778,AUH,AAN0111,Class C,CIVIL,SAFETY ROPE DAMAGED,cable ladder net Came out from wall need to Fixed,Asmatullah Tahir Muhammad,MINOR,29/10/2025,,Open,KEEP_OPEN,October-25,,
 109693,AUH,AAN0112,Class C,BATTERY,TEMPERATURE SENSOR,Vertiv Temperature sesnor Cables missing /fixed ,Asmatullah Tahir Muhammad,MAJOR,30/05/2026,30/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,Asmatullah Tahir Muhammad
@@ -902,11 +903,13 @@
 137302,AUH,AAN2043,Class A,TI,TI - OTHERS, RTN Fan No 2 Cleaned ,Asmatullah Tahir Muhammad,MINOR,04/09/2026,04/09/2026,Closed,CLOSED_UNIQUE,September-26,September-26,Asmatullah Tahir Muhammad
 153955,AUH,AAN2043,Class A,TI,TI - OTHERS, RTN Fan No 2 Cleaned ,Asmatullah Tahir Muhammad,MINOR,06/11/2026,06/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Asmatullah Tahir Muhammad
 150331,AUH,AAN2044,Class A,AIR CONDITIONING,AC CONTACTOR FAULTY,Liebert 3ton AC-2 3P COIL 24VAC 1PCS found Faulty (DURA MAX 3POLE fixed),Kanwaljit Singh,MAJOR,19/10/2026,19/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Kanwaljit Singh
-150328,AUH,AAN2044,Class A,BATTERY,LOW CAPACITY,The battery has a low backup time of 03.15 hour,Kanwaljit Singh,CRITICAL,19/10/2026,,Open,KEEP_OPEN,October-26,,
+150328,AUH,AAN2044,Class A,BATTERY,LOW CAPACITY,The battery has a low backup time of 03.15 hour,Kanwaljit Singh,CRITICAL,19/10/2026,01/12/2026,Closed,CLOSED_UNIQUE,October-26,December-26,
 18475,AUH,AAN2044,Class A,CIVIL,BOUNDARY WALL DAMAGED,Boundery wall wall Minor damage,Asmatullah Tahir Muhammad,MINOR,13/03/2025,16/06/2025,Closed,CLOSED_UNIQUE,March-25,June-25,CW TEAM
 129233,AUH,AAN2044,Class A,CIVIL,CIVIL - OTHERS,Tower platfrom coverdoor is missing ,Asmatullah Tahir Muhammad,MINOR,07/08/2026,,Open,KEEP_OPEN,August-26,,
 129234,AUH,AAN2044,Class A,CIVIL,CIVIL - OTHERS,Few cap missing on anchor bolt,Asmatullah Tahir Muhammad,MINOR,07/08/2026,,Open,KEEP_OPEN,August-26,,
 150542,AUH,AAN2044,Class A,CIVIL,CIVIL - OTHERS,Monopole Anchor bolt  caps missing.,Kanwaljit Singh,MINOR,19/10/2026,,Open,KEEP_OPEN,October-26,,
+159820,AUH,AAN2044,Class A,CIVIL,CIVIL - OTHERS,Tower platfrom coverdoor is missing ,Asmatullah Tahir Muhammad,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159821,AUH,AAN2044,Class A,CIVIL,CIVIL - OTHERS,Few cap missing on anchor bolt,Asmatullah Tahir Muhammad,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 18472,AUH,AAN2044,Class A,CIVIL,CIVIL - OTHERS,Main Earthing hole concrete block broken,Asmatullah Tahir Muhammad,MINOR,13/03/2025,16/06/2025,Closed,CLOSED_UNIQUE,March-25,June-25,CW TEAM
 18474,AUH,AAN2044,Class A,CIVIL,CIVIL - OTHERS,No gravel / crushed rock all around the boundary wall,Asmatullah Tahir Muhammad,MINOR,13/03/2025,16/06/2025,Closed,CLOSED_UNIQUE,March-25,June-25,CW TEAM
 29261,AUH,AAN2044,Class A,CIVIL,CIVIL - OTHERS,Main Earthing hole concrete block broken,Asmatullah Tahir Muhammad,MINOR,23/05/2025,16/06/2025,Closed,CLOSED_UNIQUE,May-25,June-25,CW TEAM
@@ -916,16 +919,16 @@
 74589,AUH,AAN2044,Class A,CIVIL,CIVIL - OTHERS,Tower platform door missing,Asmatullah Tahir Muhammad,MINOR,14/11/2025,20/04/2026,Closed,CLOSED_UNIQUE,November-25,April-26,
 111888,AUH,AAN2044,Class A,CIVIL,CIVIL - OTHERS,Tower platfrom coverdoor is missing ,Asmatullah Tahir Muhammad,MINOR,08/06/2026,07/08/2026,Closed,CLOSED_UNIQUE,June-26,August-26,
 111889,AUH,AAN2044,Class A,CIVIL,CIVIL - OTHERS,Few cap missing on anchor bolt,Asmatullah Tahir Muhammad,MINOR,08/06/2026,07/08/2026,Closed,CLOSED_UNIQUE,June-26,August-26,
-129232,AUH,AAN2044,Class A,CIVIL,GROUND LEVELING, No gravel / crushed rock all around the boundary wall,Asmatullah Tahir Muhammad,MINOR,07/08/2026,,Open,KEEP_OPEN,August-26,,
-150329,AUH,AAN2044,Class A,CIVIL,MAIN GATE IS RUSTED AND NEEDS REPAINTING,Main gate paint color faded,Kanwaljit Singh,MINOR,19/10/2026,,Open,KEEP_OPEN,October-26,,
-129237,AUH,AAN2044,Class A,CIVIL,SHELTER FLOOR NEEDS REPAIRING,Shelter floor & shelter roof from   inside  need to be paint ,Asmatullah Tahir Muhammad,MINOR,07/08/2026,,Open,KEEP_OPEN,August-26,,
+159819,AUH,AAN2044,Class A,CIVIL,GROUND LEVELING, No gravel / crushed rock all around the boundary wall,Asmatullah Tahir Muhammad,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159823,AUH,AAN2044,Class A,CIVIL,MAIN GATE IS RUSTED AND NEEDS REPAINTING,Main gate Need to be Paint ,Asmatullah Tahir Muhammad,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159824,AUH,AAN2044,Class A,CIVIL,SHELTER FLOOR NEEDS REPAIRING,Shelter floor & shelter roof from   inside  need to be paint ,Asmatullah Tahir Muhammad,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 63654,AUH,AAN2044,Class A,CIVIL,SHELTER ROOF REPAIR,Shelter Roof need to Paint From inside Nearby tubelight,Asmatullah Tahir Muhammad,MAJOR,01/10/2025,23/01/2026,Closed,CLOSED_UNIQUE,October-25,January-26,
 18473,AUH,AAN2044,Class A,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,Minor cracks on structure foundation plaster,Asmatullah Tahir Muhammad,MINOR,13/03/2025,16/06/2025,Closed,CLOSED_UNIQUE,March-25,June-25,CW TEAM
 52064,AUH,AAN2044,Class A,FIRE SYSTEMS,FIRE ALARM BATTERY FAULTY,Gent FACP Battery faulty (required - 12V 2.3AH 2PCS),Kanwaljeet Singh,MAJOR,22/08/2025,25/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,
 43794,AUH,AAN2044,Class A,OTHERS,OTHERS,One thermostat has been installed in the shelter,Kanwaljit Singh,MINOR,23/07/2025,23/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,Kanwaljeet Singh
 111886,AUH,AAN2044,Class A,OTHERS,PLANTATION,Remove Plant tree ,Asmatullah Tahir Muhammad,MINOR,08/06/2026,08/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Asmatullah Tahir Muhammad
 63650,AUH,AAN2044,Class A,POWER METER,POWER METER - OTHERS,MDB Iron Fram Rusty Fixed,Asmatullah Tahir Muhammad,MINOR,01/10/2025,01/10/2025,Closed,CLOSED_UNIQUE,October-25,October-25,Asmatullah Tahir Muhammad
-52068,AUH,AAN2044,Class A,SHELTER,EXTERNAL LIGHTING BULB FAULTY,Shelter external light faulty (1 SET REQUIRED),Kanwaljeet Singh,MINOR,22/08/2025,25/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,
+159818,AUH,AAN2044,Class A,SHELTER,EXTERNAL LIGHTING BULB FAULTY,External Light Glass Damage ,Asmatullah Tahir Muhammad,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 29260,AUH,AAN2044,Class A,SHELTER,SHELTER - OTHERS,Shelter Roxect Found open/fixed,Asmatullah Tahir Muhammad,MINOR,23/05/2025,23/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Asmatullah Tahir Muhammad
 74584,AUH,AAN2044,Class A,SHELTER,SHELTER - OTHERS,Shelter Roxect Found Open/closed,Asmatullah Tahir Muhammad,MINOR,14/11/2025,14/11/2025,Closed,CLOSED_UNIQUE,November-25,November-25,Asmatullah Tahir Muhammad
 150330,AUH,AAN2044,Class A,SHELTER,SITE ID DAMAGED,Du Site id faded  (Replaced) Main Gate Door,Kanwaljit Singh,MINOR,19/10/2026,19/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Kanwaljit Singh
@@ -2131,13 +2134,15 @@
 156663,AUH,AAN2271,Class C,AIR CONDITIONING,AC LEAKAGE,Liebert 3ton  ACU#1  R22 GAS Leakeges.compressor keep disconnected,Kanwaljit Singh,MAJOR,19/11/2026,,Open,KEEP_OPEN,November-26,,
 156662,AUH,AAN2271,Class C,FIRE SYSTEMS,FIRE SYSTEMS - OTHERS,1 Fe sticker  installed fire cylinder,Kanwaljit Singh,MINOR,19/11/2026,19/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Kanwaljit Singh
 23089,AUH,AAN2272,Class C,AIR CONDITIONING,AC CONTACTOR FAULTY,AC unit ONE CONTACTOR 3 POEL 24V AC is FAULTY (REPLACED),Asmatullah Tahir Muhammad,MINOR,02/04/2025,02/04/2025,Closed,CLOSED_UNIQUE,April-25,April-25,Asmatullah Tahir Muhammad
-102694,AUH,AAN2272,Class C,CIVIL,GROUND LEVELING,Sand inside the boundary fence,Kanwaljit Singh,MINOR,27/04/2026,,Open,KEEP_OPEN,April-26,,
+159890,AUH,AAN2272,Class C,CIVIL,CABLE TRAY DAMAGED,Cable try pole base paint epoxy peeling off,Kanwaljit Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159886,AUH,AAN2272,Class C,CIVIL,GROUND LEVELING,Sand inside the boundary fence,Kanwaljit Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 3546,AUH,AAN2272,Class C,CIVIL,SHELTER BASE NEEDS REPAIRING,Shelter  foundation epoxy peeling off/Minor cracks on structure foundation plaster and epoxy peeling off,Ghaias Uddin Babar,MINOR,27/09/2024,23/09/2025,Closed,CLOSED_UNIQUE,September-24,September-25,
 23083,AUH,AAN2272,Class C,CIVIL,SHELTER ROOF REPAIR,Shelter roof damage,Asmatullah Tahir Muhammad,MINOR,02/04/2025,23/09/2025,Closed,CLOSED_UNIQUE,April-25,September-25,
-102695,AUH,AAN2272,Class C,CIVIL,SHELTER STEP NEEDS REPAIRING,Shelter door step paint epoxy peeling off .Tower Structure foundation has epoxy paint peeling off. Cable try pole base paint epoxy peeling off,Kanwaljit Singh,MINOR,27/04/2026,,Open,KEEP_OPEN,April-26,,
+159887,AUH,AAN2272,Class C,CIVIL,SHELTER STEP NEEDS REPAIRING,Shelter door step paint epoxy peeling off .,Kanwaljit Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159889,AUH,AAN2272,Class C,CIVIL,TOWER STRUCTURE PAINT IS EXFOLIATED,Tower Structure foundation has epoxy paint peeling off. ,Kanwaljit Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 61061,AUH,AAN2272,Class C,FIRE SYSTEMS,FIRE ALARM BATTERY FAULTY,Gent FACP Battery faulty (replaced - 12V 2.3AH 2PCs),Kanwaljeet Singh,MINOR,23/09/2025,23/09/2025,Closed,CLOSED_UNIQUE,September-25,September-25,Kanwaljit Singh
 23086,AUH,AAN2272,Class C,MDB,LABELLING MISSING,MDB hazard sticker damaged,Asmatullah Tahir Muhammad,MINOR,02/04/2025,02/04/2025,Closed,CLOSED_UNIQUE,April-25,April-25,Asmatullah Tahir Muhammad
-102696,AUH,AAN2272,Class C,SHELTER,EXTERNAL LIGHTING BULB FAULTY,Shelter external light faulty (1 SET REQUIRED),Kanwaljit Singh,MINOR,27/04/2026,,Open,KEEP_OPEN,April-26,,
+159888,AUH,AAN2272,Class C,SHELTER,EXTERNAL LIGHTING BULB FAULTY,Shelter external light faulty (1 SET REQUIRED),Kanwaljit Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 102697,AUH,AAN2272,Class C,SHELTER,INTERNAL LIGHTING BULB FAULTY,Shelter 1 tubelight faulty (replaced),Kanwaljit Singh,MINOR,27/04/2026,27/04/2026,Closed,CLOSED_UNIQUE,April-26,April-26,Kanwaljit Singh
 23085,AUH,AAN2272,Class C,SHELTER,SITE ID DAMAGED,DU site ID sticker damaged,Asmatullah Tahir Muhammad,MINOR,02/04/2025,02/04/2025,Closed,CLOSED_UNIQUE,April-25,April-25,Asmatullah Tahir Muhammad
 5322,AUH,AAN2273,Class C,AIR CONDITIONING,AC COMPRESSOR  FAULTY,AC unit 2 Compressor found heat up need to check,Asmatullah Tahir Muhammad,MAJOR,28/11/2024,31/10/2025,Closed,CLOSED_UNIQUE,November-24,October-25,
@@ -4147,12 +4152,13 @@ AC1  FILTER DRIER FAULTY.AC1 NO COOLING .FILTER NEED TO REPLACMENT.",Kanwaljit S
 85349,AUH,AAN2549,Class C,SHELTER,INTERNAL LIGHTING BULB FAULTY,Shelter Tubelight Starter-4-65W (S10) faulty (replaced),Kanwaljeet Singh,MINOR,07/01/2026,07/01/2026,Closed,CLOSED_UNIQUE,January-26,January-26,Kanwaljeet Singh
 132048,AUH,AAN2549,Class C,SHELTER,SITE ID DAMAGED,Site Id Damage /replace ,Asmatullah Tahir Muhammad,MINOR,17/08/2026,17/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Asmatullah Tahir Muhammad
 85348,AUH,AAN2549,Class C,TI,TI - OTHERS,Gsm MW  antenna weatherproffing checked.,Kanwaljeet Singh,MINOR,07/01/2026,07/01/2026,Closed,CLOSED_UNIQUE,January-26,January-26,Kanwaljeet Singh
-123519,AUH,AAN2550,Class C,BATTERY,TEMPERATURE SENSOR,Rectifier 2 vertiv Temperature sesnor Out of Stock R42000e3,Asmatullah Tahir Muhammad,MAJOR,18/07/2026,,Open,KEEP_OPEN,July-26,,
+123519,AUH,AAN2550,Class C,BATTERY,TEMPERATURE SENSOR,Rectifier 2 vertiv Temperature sesnor Out of Stock R42000e3,Asmatullah Tahir Muhammad,MAJOR,18/07/2026,01/12/2026,Closed,CLOSED_UNIQUE,July-26,December-26,
 30998,AUH,AAN2550,Class C,CIVIL,CABLE TRAY DAMAGED,cable tray top cover missing,Asmatullah Tahir Muhammad,MINOR,30/05/2025,17/10/2025,Closed,CLOSED_UNIQUE,May-25,October-25,
 83716,AUH,AAN2550,Class C,EXTERNAL ALARMS,NOT WORKING,"Rectfier 1 swap Main Failure , LBD , Module Failure reporting Other Alarms Not   configured yet",Asmatullah Tahir Muhammad,MINOR,25/12/2025,18/07/2026,Closed,CLOSED_UNIQUE,December-25,July-26,
 30994,AUH,AAN2550,Class C,SHELTER,SITE ID DAMAGED,DU Sticker damage /Replace,Asmatullah Tahir Muhammad,MINOR,30/05/2025,30/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Asmatullah Tahir Muhammad
 30993,AUH,AAN2550,Class C,TI,TI - OTHERS,weatherproof are checked,Asmatullah Tahir Muhammad,MINOR,30/05/2025,30/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Asmatullah Tahir Muhammad
 123517,AUH,AAN2550,Class C,TI,TI - OTHERS,Weatherproof are checked ,Asmatullah Tahir Muhammad,MINOR,18/07/2026,18/07/2026,Closed,CLOSED_UNIQUE,July-26,July-26,Asmatullah Tahir Muhammad
+159810,AUH,AAN2550,Class C,TI,TI - OTHERS,Rectifier 2 vertiv Temperature sesnor cables Missing /fixed ,Asmatullah Tahir Muhammad,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Asmatullah Tahir Muhammad
 30060,AUH,AAN2552,Class C,AIR CONDITIONING,AC LEAKAGE,Ac unit2 suction charging Line Lakage replace,Asmatullah Tahir Muhammad,MAJOR,27/05/2025,27/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Asmatullah Tahir Muhammad
 131339,AUH,AAN2552,Class C,CIVIL,SHELTER BASE NEEDS REPAIRING,Shelter foundation has epoxy paint peeling off.       ,Kanwaljit Singh,MINOR,14/08/2026,,Open,KEEP_OPEN,August-26,,
 131340,AUH,AAN2552,Class C,CIVIL,SHELTER ROOF REPAIR,shelter roof rusty,Kanwaljit Singh,MINOR,14/08/2026,,Open,KEEP_OPEN,August-26,,
@@ -5474,7 +5480,7 @@ AC1  FILTER DRIER FAULTY.AC1 NO COOLING .FILTER NEED TO REPLACMENT.",Kanwaljit S
 139595,AUH,AAN3229,Class C,SHELTER,SITE ID DAMAGED,Site ID Damage /replace ,Asmatullah Tahir Muhammad,MINOR,12/09/2026,12/09/2026,Closed,CLOSED_UNIQUE,September-26,September-26,Asmatullah Tahir Muhammad
 111378,AUH,AAN3230,Class C,BATTERY,TEMPERATURE SENSOR,Rectifier battery temperature sensor cable reshuffle & battery temp alarm configured.,Kanwaljit Singh,MAJOR,05/06/2026,05/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Kanwaljit Singh
 26288,AUH,AAN3230,Class C,DC SYSTEM,AIR FILTER DAMAGED,Vertiv Rectifier Airfilter damage /replce,Asmatullah Tahir Muhammad,MINOR,07/05/2025,07/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Asmatullah Tahir Muhammad
-111377,AUH,AAN3230,Class C,DC SYSTEM,DC SYSTEM DOOR SENSOR FAULTY,Rectifier door sensor faulty.alarm make loop,Kanwaljit Singh,MINOR,05/06/2026,,Open,KEEP_OPEN,June-26,,
+159892,AUH,AAN3230,Class C,DC SYSTEM,DC SYSTEM DOOR SENSOR FAULTY,Rectifier door sensor faulty.alarm make loop,Kanwaljit Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 26287,AUH,AAN3230,Class C,SHELTER,SITE ID DAMAGED,Site ID Missing Fixed,Asmatullah Tahir Muhammad,MINOR,07/05/2025,07/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Asmatullah Tahir Muhammad
 124034,AUH,AAN3231,Class C,BATTERY,TEMPERATURE SENSOR,Vertiv Rectifier battery temperature sensor cable reshuffle & battery temp alarm configured.,Kanwaljit Singh,MAJOR,20/07/2026,20/07/2026,Closed,CLOSED_UNIQUE,July-26,July-26,Kanwaljit Singh
 124033,AUH,AAN3231,Class C,TI,TI - OTHERS,Gsm  antenna weatherproffing checked.,Kanwaljit Singh,MINOR,20/07/2026,20/07/2026,Closed,CLOSED_UNIQUE,July-26,July-26,Kanwaljit Singh
@@ -5668,7 +5674,8 @@ AC1  FILTER DRIER FAULTY.AC1 NO COOLING .FILTER NEED TO REPLACMENT.",Kanwaljit S
 146545,AUH,AAN3286,Class C,OTHERS,PLANTATION,Grass on site (Removed),Kanwaljit Singh,MINOR,05/10/2026,05/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Kanwaljit Singh
 92736,AUH,AAN3286,Class C,TI,TI - OTHERS,weatherproof are checked,Asmatullah Tahir Muhammad,MINOR,11/02/2026,11/02/2026,Closed,CLOSED_UNIQUE,February-26,February-26,Asmatullah Tahir Muhammad
 108799,AUH,AAN3287,Class C,BATTERY,TEMPERATURE SENSOR,Rectifier battery temperature sensor cable reshuffle & battery temp alarm configured.,Kanwaljit Singh,MAJOR,21/05/2026,21/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,Kanwaljit Singh
-108797,AUH,AAN3287,Class C,CIVIL,SHELTER SUNSHADE FOUNDATION NEEDS REPAIRING,Sunshade& monopole structure foundation has epoxy paint peeling off.                                                   ,Kanwaljit Singh,MINOR,21/05/2026,,Open,KEEP_OPEN,May-26,,
+159877,AUH,AAN3287,Class C,CIVIL,SHELTER SUNSHADE FOUNDATION NEEDS REPAIRING,Sunshade structure foundation has epoxy paint peeling off.                                                   ,Kanwaljit Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159879,AUH,AAN3287,Class C,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,Monopole structure foundation has epoxy paint peeling off.               ,Kanwaljit Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 120714,AUH,AAN3288,Class C,BATTERY,TEMPERATURE SENSOR,Rectifier Temperature Sensor Out of stock R482000e3  rectifier ,Asmatullah Tahir Muhammad,MAJOR,09/07/2026,,Open,KEEP_OPEN,July-26,,
 67484,AUH,AAN3288,Class C,CIVIL,CIVIL - OTHERS,Fiber Roxect Found open/fixed,Asmatullah Tahir Muhammad,MINOR,15/10/2025,15/10/2025,Closed,CLOSED_UNIQUE,October-25,October-25,Asmatullah Tahir Muhammad
 67483,AUH,AAN3288,Class C,TI,TI - OTHERS,Weatherproof are checked,Asmatullah Tahir Muhammad,MINOR,15/10/2025,15/10/2025,Closed,CLOSED_UNIQUE,October-25,October-25,Asmatullah Tahir Muhammad
@@ -6251,6 +6258,8 @@ AC1  FILTER DRIER FAULTY.AC1 NO COOLING .FILTER NEED TO REPLACMENT.",Kanwaljit S
 30480,AUH,AAN3449,Class C,SHELTER,INTERNAL LIGHTING BULB FAULTY,The entire set of tubelight has been replaced because the old set was damaged.,Kanwaljeet Singh,MINOR,28/05/2025,28/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Kanwaljeet Singh
 30479,AUH,AAN3449,Class C,SHELTER,SITE ID DAMAGED,Site ID Tag damaged (Replaced),Kanwaljeet Singh,MINOR,28/05/2025,28/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Kanwaljeet Singh
 54861,AUH,AAN3449,Class C,TI,TI - OTHERS,Weatherproof are checked,Asmatullah Tahir Muhammad,MINOR,02/09/2025,02/09/2025,Closed,CLOSED_UNIQUE,September-25,September-25,Asmatullah Tahir Muhammad
+159882,AUH,AAN3457,Class C,BATTERY,TEMPERATURE SENSOR,Vertiv Rectifier battery temperature sensor cable reshuffle & battery temp alarm configured.,Kanwaljit Singh,MAJOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Kanwaljit Singh
+159881,AUH,AAN3457,Class C,SHELTER,SITE ID DAMAGED,Du Site id faded (Replaced) Vertiv Rectifier Door,Kanwaljit Singh,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Kanwaljit Singh
 20979,AUH,AAN3497,Class C,AWL,AWL BULB FAULTY,AWL main lamps faulty -12V (not replaced because the rigger has already climbed two towers),Girish Dongra Kotharkar,MINOR,28/03/2025,03/04/2025,Closed,CLOSED_UNIQUE,March-25,April-25,SRT Team
 106640,AUH,AAN3497,Class C,BATTERY,TEMPERATURE SENSOR,vertiv Temperature Sesnore faulty/fixed ,Asmatullah Tahir Muhammad,MAJOR,14/05/2026,14/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,Asmatullah Tahir Muhammad
 149823,AUH,AAN3497,Class C,CIVIL,BOUNDARY WALL DAMAGED,Boundery Wall Paints Damage ,Asmatullah Tahir Muhammad,MINOR,16/10/2026,,Open,KEEP_OPEN,October-26,,
@@ -7729,7 +7738,7 @@ AC1  FILTER DRIER FAULTY.AC1 NO COOLING .FILTER NEED TO REPLACMENT.",Kanwaljit S
 108735,NE,AJM2178,Class B,TI,TI - OTHERS,"RTN, BBU FAN CLEAN, IXR AIR  FILTER CLEAN",Hansaka Chathuranga At,MINOR,21/05/2026,21/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,Hansaka Chathuranga At
 134725,NE,AJM2178,Class B,TI,TI - OTHERS, WEATHERPROOFING DAMAGE FIXED ,Mohammad Asif,MINOR,26/08/2026,26/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Mohammad Asif
 159592,NE,AJM2178,Class B,TI,TI - OTHERS,"RTN, BBU FAN, IXR AIR FILTER CLEAN",Hansaka Chathuranga At,MINOR,30/11/2026,30/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Hansaka Chathuranga At
-114205,NE,AJM2179,Class A,AIR CONDITIONING,AC UNIT BACK COVER INSULATION,AC INSULATION FIX,Hansaka Chathuranga,MAJOR,17/06/2026,17/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Hansaka Chathuranga At
+159851,NE,AJM2179,Class A,AIR CONDITIONING,AC UNIT BACK COVER INSULATION,AC INSULATION - FIX,Hansaka Chathuranga At,MAJOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 32692,NE,AJM2179,Class A,AIR CONDITIONING,AIR CONDITIONING - OTHERS,BOTH AC COMPRESSOR RUSTY AREA PAINTED,Faheem Abdullah Muhammad Abdullah,MINOR,09/06/2025,09/06/2025,Closed,CLOSED_UNIQUE,June-25,June-25,Faheem Abdullah Muhammad Abdullah
 74293,NE,AJM2179,Class A,AIR CONDITIONING,AIR CONDITIONING - OTHERS,BOTH ACU COMPRESSOR RUSTY AREA PAINTED,Faheem Muhammad,MINOR,13/11/2025,13/11/2025,Closed,CLOSED_UNIQUE,November-25,November-25,Faheem Muhammad
 145375,NE,AJM2179,Class A,AIR CONDITIONING,OUTDOOR AC CONDENSER MOTOR FAULTY,BOTH ACU CONDENSER DAMAGE FROM IN SIDE NEED TO CHECK ,Mohammad Asif,CRITICAL,01/10/2026,02/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,SRT Team
@@ -7792,14 +7801,14 @@ AC1  FILTER DRIER FAULTY.AC1 NO COOLING .FILTER NEED TO REPLACMENT.",Kanwaljit S
 114482,NE,AJM2181,Class C,SHELTER,SITE ID DAMAGED,DU STICKER INSTALLED ON SHELTER DOOR,Nouman Ahmed,MINOR,17/06/2026,17/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Mohammad Noman
 24958,NE,AJM2181,Class C,TI,TI - OTHERS,WEATHERPROOFINGDAMAGE FIXED,MOhammad Asif,MINOR,26/04/2025,26/04/2025,Closed,CLOSED_UNIQUE,April-25,April-25,Mohammad Asif
 156870,NE,AJM2181,Class C,TI,TI - OTHERS,"RTN, BBU FAN, IXR AIR FILTER CLEAN",Hansaka Chathuranga At,MINOR,20/11/2026,20/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Hansaka Chathuranga At
-145379,NE,AJM2182,Class A,AIR CONDITIONING,AC COMPRESSOR  FAULTY,ACU#1 LIEBERT 3 TON COMPRESSOR HAVE ABNORMAL SOUND NEED TO CHECK ,Mohammad Asif,CRITICAL,01/10/2026,05/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,
+159860,NE,AJM2182,Class A,AIR CONDITIONING,AC COMPRESSOR  FAULTY,AC 1 COMPRESSOR ABNORMAL SOUND,Hansaka Chathuranga At,CRITICAL,01/12/2026,,Open,KEEP_OPEN,December-26,,
 145381,NE,AJM2182,Class A,AIR CONDITIONING,AC FILTER REPLACED,BOTH ACU AIR FILTER DAMAGE LIEBERT 3 TON NEED TO REPLACE WE DON’T HAVE IN CAR KIT,Mohammad Asif,MAJOR,01/10/2026,05/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,
-114202,NE,AJM2182,Class A,AIR CONDITIONING,AC UNIT BACK COVER INSULATION,AC SIDE GRILL DAMAGE - THIS SPARE PART NOT AVAILABLE IN WAREHOUSE -LIEBERT 3 TON,Hansaka Chathuranga,MAJOR,17/06/2026,22/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,
+159859,NE,AJM2182,Class A,AIR CONDITIONING,AC UNIT BACK COVER INSULATION,"AC SIDE GRILL DAMAGE, THIS ITEM NOT AVAILABLE AT WAREHOUSE INVENTORY",Hansaka Chathuranga At,MAJOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 74296,NE,AJM2182,Class A,AIR CONDITIONING,AIR CONDITIONING - OTHERS,ACU1 COMPRESSOR BLACK PAINT APPLIED,Faheem Muhammad,MINOR,13/11/2025,13/11/2025,Closed,CLOSED_UNIQUE,November-25,November-25,Faheem Muhammad
 46594,NE,AJM2182,Class A,AIR CONDITIONING,INDOOR AC BLOWER MOTOR FAULTY,ACU1 LIEBERT 3 TON BLOWER MOTOR MAKING ABNORMAL SOUND NEED TO CHECK,Faheem Abdullah Muhammad Abdullah,CRITICAL,04/08/2025,07/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,
 145380,NE,AJM2182,Class A,AIR CONDITIONING,OUTDOOR AC CONDENSER MOTOR FAULTY,BOTH ACU CONDENSER DAMAGE FROM IN SIDE NEED TO CHECK ,Mohammad Asif,CRITICAL,01/10/2026,02/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,SRT Team
-145384,NE,AJM2182,Class A,BATTERY,BATTERY MISSING,huawei rectifier battery not available also battery cable not install,Mohammad Asif,CRITICAL,01/10/2026,,Open,KEEP_OPEN,October-26,,
-145383,NE,AJM2182,Class A,BATTERY,TEMPERATURE SENSOR,huawei rectifier battery tamp sensor not awailable need to install ,Mohammad Asif,MAJOR,01/10/2026,,Open,KEEP_OPEN,October-26,,
+159858,NE,AJM2182,Class A,BATTERY,BATTERY MISSING,HUAWEI DC SYSTEM BATTERIES NOT INSTALLED,Hansaka Chathuranga At,CRITICAL,01/12/2026,,Open,KEEP_OPEN,December-26,,
+145383,NE,AJM2182,Class A,BATTERY,TEMPERATURE SENSOR,huawei rectifier battery tamp sensor not awailable need to install ,Mohammad Asif,MAJOR,01/10/2026,01/12/2026,Closed,CLOSED_UNIQUE,October-26,December-26,
 74295,NE,AJM2182,Class A,BATTERY,WEAK BATTERY,1 BATTERY WEAK,Faheem Muhammad,CRITICAL,13/11/2025,17/06/2026,Closed,CLOSED_UNIQUE,November-25,June-26,
 7098,NE,AJM2182,Class A,CIVIL,SHELTER ROOF REPAIR,Shelter rusty need to repair,Naveen Chakoo,MAJOR,04/12/2024,04/10/2025,Closed,CLOSED_UNIQUE,December-24,October-25,
 87807,NE,AJM2182,Class A,DC SYSTEM,DC SYSTEM - OTHERS,DC SYSTEM PARAMETERS SET,Hansaka Chathuranga At,MINOR,17/01/2026,17/01/2026,Closed,CLOSED_UNIQUE,January-26,January-26,Hansaka Chathuranga
@@ -7808,6 +7817,7 @@ AC1  FILTER DRIER FAULTY.AC1 NO COOLING .FILTER NEED TO REPLACMENT.",Kanwaljit S
 133028,NE,AJM2182,Class A,FIRE SYSTEMS,FIRE ALARM BATTERY FAULTY,GENT FIRE PANAL BATTERY FAULTY REPLACED 2.1A 12V,Mohammad Asif,MAJOR,20/08/2026,20/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Mohammad Asif
 13175,NE,AJM2182,Class A,FIRE SYSTEMS,FIRE SYSTEMS - OTHERS,FE STICKER INSTALLED,Faheem Muhammad,MINOR,01/02/2025,01/02/2025,Closed,CLOSED_UNIQUE,February-25,February-25,Faheem Muhammad
 114204,NE,AJM2182,Class A,FIRE SYSTEMS,FIRE SYSTEMS - OTHERS,FE STICKER REPLACE,Hansaka Chathuranga,MINOR,17/06/2026,17/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Hansaka Chathuranga At
+159854,NE,AJM2182,Class A,SHELTER,EXTERNAL LIGHTING BULB FAULTY,EXTERNAL LIGHT BULB REPLACE,Hansaka Chathuranga At,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 133027,NE,AJM2182,Class A,SHELTER,SITE ID DAMAGED,DU ID PLACED AT SHELTER DOOR ,Mohammad Asif,MINOR,20/08/2026,20/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Mohammad Asif
 31757,NE,AJM2182,Class A,TI,TI - OTHERS,"RTN,BBU FAN , IXR-6 AIR FILTER CLEAN",Hansaka Chathuranga At,MINOR,02/06/2025,02/06/2025,Closed,CLOSED_UNIQUE,June-25,June-25,Hansaka Chathuranga At
 114203,NE,AJM2182,Class A,TI,TI - OTHERS,"RTN, BBU FAN, IXR AIR FILTER CLEAN",Hansaka Chathuranga,MINOR,17/06/2026,17/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Hansaka Chathuranga At
@@ -10121,7 +10131,7 @@ AC1  FILTER DRIER FAULTY.AC1 NO COOLING .FILTER NEED TO REPLACMENT.",Kanwaljit S
 155652,AUH,AUH0594,Class C,SHELTER,SITE ID DAMAGED,Du Sticker,Raja Gurusamy,MINOR,12/11/2026,12/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Raja Gurusamy
 103685,AUH,AUH0595,Class C,CIVIL,SHELTER PADLOCK HOOK IS CUT,FCOB CABINET DOOR LOCK BROCKEN,Basit Khan,MAJOR,01/05/2026,,Open,KEEP_OPEN,May-26,,
 582,AUH,AUH0595,Class C,EXTERNAL ALARMS,CABLES NOT ROUTED PROPERLY,ALARM CABLE NOT PATCHED CABINET END,Basit Khan,MINOR,13/07/2024,31/10/2025,Closed,CLOSED_UNIQUE,July-24,October-25,
-103686,AUH,AUH0595,Class C,EXTERNAL ALARMS,NOT WORKING,DELTA RECTIFIER ALARM NOT REPORTING ALARM CABLE & EAC CABLE NOT INSTALLED. NEED 5M ALARM CABLE,Basit Khan,MINOR,01/05/2026,,Open,KEEP_OPEN,May-26,,
+159833,AUH,AUH0595,Class C,EXTERNAL ALARMS,NOT WORKING,DELTA RECTIFIER ALARM NOT REPORTING ALARM CABLE & EAC CABLE NOT INSTALLED. NEED 15M ALARM CABLE,Basit Khan,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 117080,AUH,AUH0597,Class C,EXTERNAL ALARMS,NOT WORKING,"Remote Room 10th Floor DELTA Rectfier Alarm Not Working , 2G Blocked",Prabat Kumat,MINOR,26/06/2026,,Open,KEEP_OPEN,June-26,,
 13084,AUH,AUH0598,Class C,EXTERNAL ALARMS,NOT WORKING,Delta alarms not reporting 2G locked,Mohsinuddin Mohammad,MINOR,31/01/2025,12/08/2025,Closed,CLOSED_UNIQUE,January-25,August-25,
 130428,AUH,AUH0599,Class C,BATTERY,TEMPERATURE SENSOR,Vertiv 2000e3 rectifier temparature sensor cut/missing(Fixed new),Muhammad Sultan Safdar Hussain,MAJOR,11/08/2026,11/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Muhammad Sultan Safdar Hussain
@@ -10572,11 +10582,13 @@ Note- Nokia 2G and S-Ran Nokia FSMF (System Module) is working on site.",Girish 
 117577,AUH,AUH2004,Class C,SHELTER,SITE ID DAMAGED,Site ID Tag damaged  ( Replaced ),Girish Dongra Kotharkar,MINOR,29/06/2026,29/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Girish Dongra Kotharkar
 30395,AUH,AUH2004,Class C,TI,BTS FILTER DAMAGE/MISSING,AMOD air filter damaged (filter replaced),Ghaias Uddin Babar,MINOR,28/05/2025,28/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Ghaias Uddin Babar
 117579,AUH,AUH2004,Class C,TI,TI - OTHERS,GSM Antenna weatherproffing   checked done  and Microwave ODU  weatherproffing  checked done ,Girish Dongra Kotharkar,MINOR,29/06/2026,29/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Girish Dongra Kotharkar
-116510,AUH,AUH2005,Class C,BATTERY,TEMPERATURE SENSOR,Vertiv R48-2000e3 Rectifier-2 (outdoor)-Battery temperature sensor probe has been installed inside ( Note-new item was not installed because it is out of stock in the WH),Girish Dongra Kotharkar,MAJOR,25/06/2026,,Open,KEEP_OPEN,June-26,,
+159975,AUH,AUH2005,Class C,AIR CONDITIONING,AIR CONDITIONING - OTHERS, All all battery faulty indoor and out door faulty ,Raja Gurusamy,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Raja Gurusamy
+159950,AUH,AUH2005,Class C,BATTERY,TEMPERATURE SENSOR,VERTIV TEMPERATURE SENSOR FIXED ,Raja Gurusamy,MAJOR,30/11/2026,30/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Raja Gurusamy
 116504,AUH,AUH2005,Class C,CIVIL,CIVIL - OTHERS,Stopper not installed at the top of the monopole safety rail,Girish Dongra Kotharkar,MINOR,25/06/2026,,Open,KEEP_OPEN,June-26,,
 68134,AUH,AUH2005,Class C,CIVIL,CIVIL - OTHERS,Stopper not installed at the top of the monopole safety rail,Girish Dongra Kotharkar,MINOR,17/10/2025,25/06/2026,Closed,CLOSED_UNIQUE,October-25,June-26,
 23666,AUH,AUH2005,Class C,CIVIL,MAIN GATE IS RUSTED AND NEEDS REPAINTING,main gate paint Faded,Ghaias Uddin Babar,MINOR,18/04/2025,17/10/2025,Closed,CLOSED_UNIQUE,April-25,October-25,
 116506,AUH,AUH2005,Class C,CIVIL,SHELTER BASE NEEDS REPAIRING,Shelter base has plaster cracks and step has epoxy paint peeling off,Girish Dongra Kotharkar,MINOR,25/06/2026,,Open,KEEP_OPEN,June-26,,
+159948,AUH,AUH2005,Class C,CIVIL,SHELTER ROOF REPAIR,Shalter need paint ,Raja Gurusamy,MINOR,30/11/2026,,Open,KEEP_OPEN,November-26,,
 116505,AUH,AUH2005,Class C,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,Structure foundation has minor cracks and epoxy paint peeling off,Girish Dongra Kotharkar,MINOR,25/06/2026,,Open,KEEP_OPEN,June-26,,
 68139,AUH,AUH2005,Class C,FIRE SYSTEMS,FIRE ALARM BATTERY FAULTY,Gent FACP Battery faulty (required - 12V 2.3AH 2PC  (not replace due to out of stock in wh),Girish Dongra Kotharkar,MINOR,17/10/2025,31/10/2025,Closed,CLOSED_UNIQUE,October-25,October-25,
 116509,AUH,AUH2005,Class C,SHELTER,SITE ID DAMAGED,Site ID Tag damaged  ( Replaced ),Girish Dongra Kotharkar,MINOR,25/06/2026,25/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Girish Dongra Kotharkar
@@ -10621,6 +10633,7 @@ Note- Nokia 2G and S-Ran Nokia FSMF (System Module) is working on site.",Girish 
 129612,AUH,AUH2014,Class C,TI,TI - OTHERS,GSM Antenna weatherproffing  is checked done  and Microwave ODU  weatherproffing  is checked done ,Girish Dongra Kotharkar,MINOR,08/08/2026,08/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Girish Dongra Kotharkar
 116514,AUH,AUH2015,Class C,AWL,AWL BULB FAULTY,AWL Main lamp -48V faulty 1PCs  (not replaced due to rigger is working with the other team),Girish Dongra Kotharkar,MINOR,25/06/2026,03/07/2026,Closed,CLOSED_UNIQUE,June-26,July-26,
 68110,AUH,AUH2015,Class C,CIVIL,CIVIL - OTHERS,"Structure foundation Anchor bolt washers  and caps missing,  on bolts",Ghaias Uddin Babar,MINOR,17/10/2025,25/06/2026,Closed,CLOSED_UNIQUE,October-25,June-26,
+159939,AUH,AUH2015,Class C,CIVIL,SHELTER BASE NEEDS REPAIRING,Shalter foundation and shalter step damage,Raja Gurusamy,MINOR,30/11/2026,,Open,KEEP_OPEN,November-26,,
 68111,AUH,AUH2015,Class C,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,Tower foundation epoxy paint peeling off,Ghaias Uddin Babar,MINOR,17/10/2025,25/06/2026,Closed,CLOSED_UNIQUE,October-25,June-26,
 116515,AUH,AUH2015,Class C,FIRE SYSTEMS,FIRE ALARM BATTERY FAULTY,Gent FACP Battery is faulty ( FACP Battery-12V 2.1/2.2AH  ) -not replace due to out of stock in wh,Girish Dongra Kotharkar,MINOR,25/06/2026,03/07/2026,Closed,CLOSED_UNIQUE,June-26,July-26,
 68115,AUH,AUH2015,Class C,POWER METER,POWER METER CABLES ARE DAMANGED,ADDC Meter power cable damange,Ghaias Uddin Babar,MINOR,17/10/2025,31/10/2025,Closed,CLOSED_UNIQUE,October-25,October-25,
@@ -10734,10 +10747,12 @@ Note- Nokia 2G and S-Ran Nokia FSMF (System Module) is working on site.",Girish 
 96122,AUH,AUH2031,Class C,TI,TI - OTHERS,GSM Antenna weatherproffing checked done and Microwave ODU  weatherproffing  checked done,Girish Dongra Kotharkar,MINOR,27/02/2026,27/02/2026,Closed,CLOSED_UNIQUE,February-26,February-26,Girish Dongra Kotharkar
 85585,AUH,AUH2032,Class C,AIR CONDITIONING,CONTROL PANEL FAULTY,AC Controller ABB Panel ACU-2 Run indicator lights faulty ( required-indicator 240V lights 1PCs),Girish Dongra Kotharkar,MAJOR,08/01/2026,16/05/2026,Closed,CLOSED_UNIQUE,January-26,May-26,
 130612,AUH,AUH2032,Class C,AWL,AWL BULB FAULTY,AWL std by lamp is faulty -48V ( (not replaced due to the no rigger on team)-Palm tree tower 30mtr,Girish Dongra Kotharkar,MINOR,12/08/2026,26/09/2026,Closed,CLOSED_UNIQUE,August-26,September-26,SRT Team
-130614,AUH,AUH2032,Class C,BATTERY,TEMPERATURE SENSOR,Vertiv R48-2000e3 Rectifier (Outdoor)-system-1 Battery temperature sensor probe has been installed inside( Note- now is working system-1 sensor. new item was not installed because it is out of stock in the WH),Girish Dongra Kotharkar,MAJOR,12/08/2026,,Open,KEEP_OPEN,August-26,,
+159951,AUH,AUH2032,Class C,BATTERY,TEMPERATURE SENSOR,VERTIV TEMPERATURE SENSOR FIXED ,Raja Gurusamy,MAJOR,30/11/2026,30/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Raja Gurusamy
 6798,AUH,AUH2032,Class C,CIVIL,BOUNDARY WALL DAMAGED,Boundary wall Damage,Ghaias Uddin Babar,MINOR,26/11/2024,08/01/2026,Closed,CLOSED_UNIQUE,November-24,January-26,
 130610,AUH,AUH2032,Class C,CIVIL,BOUNDARY WALL PAINT WORK,Boundary wall plaster minor cracks,Girish Dongra Kotharkar,MINOR,12/08/2026,,Open,KEEP_OPEN,August-26,,
+159945,AUH,AUH2032,Class C,CIVIL,SHELTER ROOF REPAIR,Shalter rusty ,Raja Gurusamy,MINOR,30/11/2026,,Open,KEEP_OPEN,November-26,,
 130611,AUH,AUH2032,Class C,CIVIL,SHELTER STEP NEEDS REPAIRING,Shelter step has epoxy paint peeling off,Girish Dongra Kotharkar,MINOR,12/08/2026,,Open,KEEP_OPEN,August-26,,
+159942,AUH,AUH2032,Class C,CIVIL,SHELTER WALL NEEDS REPAINTING,Shalter need paint ,Raja Gurusamy,MINOR,30/11/2026,,Open,KEEP_OPEN,November-26,,
 130609,AUH,AUH2032,Class C,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,Structure foundation has epoxy paint peeling off some of part,Girish Dongra Kotharkar,MINOR,12/08/2026,,Open,KEEP_OPEN,August-26,,
 85584,AUH,AUH2032,Class C,DC SYSTEM,AIR FILTER DAMAGED,Vertiv rectifier (Outdoor) door dust proof filter major damaged  (replaced),Girish Dongra Kotharkar,MINOR,08/01/2026,08/01/2026,Closed,CLOSED_UNIQUE,January-26,January-26,Girish Dongra Kotharkar
 108720,AUH,AUH2034,Class B,AIR CONDITIONING,AIR CONDITIONING - OTHERS,AC Alfa Termostat Fix (ABB),Ghaias Uddin Babar,MINOR,21/05/2026,21/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,Ghaias Uddin Babar
@@ -14225,9 +14240,9 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 57176,AUH,AUH2420,Class A,TI,TI - OTHERS,4 RTN Fan clane,Ghaias Uddin Babar,MINOR,11/09/2025,11/09/2025,Closed,CLOSED_UNIQUE,September-25,September-25,Ghaias Uddin Babar
 146467,AUH,AUH2420,Class A,TI,TI - OTHERS,4 RTN Fan clean,Ghaias Uddin Babar,MINOR,05/10/2026,05/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Ghaias Uddin Babar
 146477,AUH,AUH2420,Class A,TI,TI - OTHERS,Weather Proof Checked,Ghaias Uddin Babar,MINOR,05/10/2026,05/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Ghaias Uddin Babar
-104984,AUH,AUH2421,Class C,BATTERY,TEMPERATURE SENSOR,Vertiv Rectifier Battery Temperature Sensor calbe missing  (Outdoor ),Ghaias Uddin Babar,MAJOR,07/05/2026,,Open,KEEP_OPEN,May-26,,
+159962,AUH,AUH2421,Class C,BATTERY,TEMPERATURE SENSOR,VERTIV TEMPERATURE SENSOR FIXED ,Raja Gurusamy,MAJOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Raja Gurusamy
 61081,AUH,AUH2421,Class C,CIVIL,BOUNDARY WALL DAMAGED,Boundary wall has minor cracks,Mohsinuddin Mohammad,MINOR,22/09/2025,07/05/2026,Closed,CLOSED_UNIQUE,September-25,May-26,
-104981,AUH,AUH2421,Class C,CIVIL,BOUNDARY WALL PAINT WORK,Boundary wall epoxy paint peeling off,Ghaias Uddin Babar,MINOR,07/05/2026,13/06/2026,Closed,CLOSED_UNIQUE,May-26,June-26,
+159956,AUH,AUH2421,Class C,CIVIL,BOUNDARY WALL PAINT WORK,BOUNDARY WALL PAINT WORK,Raja Gurusamy,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 104983,AUH,AUH2421,Class C,CIVIL,CIVIL - OTHERS,"Structure Foundation Anchor bolt washers and caps missing, no greased petro tape on bolts",Ghaias Uddin Babar,MINOR,07/05/2026,13/06/2026,Closed,CLOSED_UNIQUE,May-26,June-26,
 104986,AUH,AUH2421,Class C,CIVIL,GROUND LEVELING,Crushed rock required inside the boundary,Ghaias Uddin Babar,MINOR,07/05/2026,13/06/2026,Closed,CLOSED_UNIQUE,May-26,June-26,
 104989,AUH,AUH2421,Class C,CIVIL,MAIN GATE IS RUSTED AND NEEDS REPAINTING,Main gate Rusty need paint,Ghaias Uddin Babar,MINOR,07/05/2026,13/06/2026,Closed,CLOSED_UNIQUE,May-26,June-26,
@@ -14238,6 +14253,8 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 104977,AUH,AUH2421,Class C,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,Tower structure foundation damaged,Ghaias Uddin Babar,MINOR,07/05/2026,13/06/2026,Closed,CLOSED_UNIQUE,May-26,June-26,
 104987,AUH,AUH2421,Class C,FIRE SYSTEMS,FIRE ALARM BATTERY FAULTY,FE Panel Battery Faulty ,Ghaias Uddin Babar,MINOR,07/05/2026,15/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,
 61088,AUH,AUH2421,Class C,FIRE SYSTEMS,FIRE SYSTEMS - OTHERS,FACP has minor alarms,Mohsinuddin Mohammad,MINOR,22/09/2025,29/09/2025,Closed,CLOSED_UNIQUE,September-25,September-25,
+159967,AUH,AUH2421,Class C,OTHERS,OTHERS,Spray-CRC (Contact Cleaner),Raja Gurusamy,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Raja Gurusamy
+159958,AUH,AUH2421,Class C,POWER METER,POWER METER CABINET DAMAGED,Meter main incomer cable damage ,Raja Gurusamy,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 104988,AUH,AUH2421,Class C,SHELTER,SITE ID DAMAGED,Shelter door fix site ID,Ghaias Uddin Babar,MINOR,07/05/2026,07/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,Ghaias Uddin Babar
 104985,AUH,AUH2421,Class C,TI,TI - OTHERS,Weather proffing OK,Ghaias Uddin Babar,MINOR,07/05/2026,07/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,Ghaias Uddin Babar
 109710,AUH,AUH2422,Class C,AIR CONDITIONING,AC CAPACITOR FAULTY,AC2  Condenser Fan Motor Capacitor faulty Change ,Ghaias Uddin Babar,MINOR,30/05/2026,30/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,Ghaias Uddin Babar
@@ -18381,6 +18398,7 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 67824,AUH,AUH2982,Class C,DC SYSTEM,DC SYSTEM - OTHERS,Rectifier base rusty(Painted),Muhammad Sultan Safdar Hussain,MINOR,16/10/2025,16/10/2025,Closed,CLOSED_UNIQUE,October-25,October-25,Muhammad Sultan Safdar Hussain
 133298,AUH,AUH2982,Class C,DC SYSTEM,DC SYSTEM - OTHERS,Rectifier base rusty(Painted),Muhammad Sultan Safdar Hussain,MINOR,20/08/2026,20/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Muhammad Sultan Safdar Hussain
 20539,AUH,AUH2982,Class C,MDB,LABELLING MISSING,Power DB Danger sticker missing 415V,Muhammad Sultan,MINOR,25/03/2025,25/03/2025,Closed,CLOSED_UNIQUE,March-25,March-25,Muhammad Sultan
+159965,AUH,AUH2982,Class C,OTHERS,OTHERS,Spray-Foam,Raja Gurusamy,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Raja Gurusamy
 16049,AUH,AUH2983,Class A,AIR CONDITIONING,AC CONTACTOR FAULTY,AC1 contaactor 3poil 24 V FAULTY,Muhammad Sultan,MAJOR,03/02/2025,03/02/2025,Closed,CLOSED_UNIQUE,February-25,February-25,Muhammad Sultan
 21449,AUH,AUH2983,Class A,AIR CONDITIONING,AC FAN FAULTY,Cooline 3ton ac1 condenser motor fan blade broken,Muhammad Sultan,CRITICAL,02/04/2025,07/04/2025,Closed,CLOSED_UNIQUE,April-25,April-25,SRT Team
 78099,AUH,AUH2983,Class A,AIR CONDITIONING,AIR CONDITIONING - OTHERS,AC thermostat installed,Muhammad Sultan Safdar Hussain,MINOR,28/11/2025,28/11/2025,Closed,CLOSED_UNIQUE,November-25,November-25,Muhammad Sultan Safdar Hussain
@@ -18842,10 +18860,12 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 112075,AUH,AUH3126,Class C,AIR CONDITIONING,AC NOT COOLING,AC1 Not Working _Cooline 3TON,Prabat Kumat,MAJOR,08/06/2026,,Open,KEEP_OPEN,June-26,,
 112074,AUH,AUH3126,Class C,MDB,MDB - OTHERS,"Hazard Sticker Replaced on MDB , Used 2pcs",Prabat Kumat,MINOR,08/06/2026,08/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Prabhat Kumar Suresh Prasad
 112076,AUH,AUH3126,Class C,SHELTER,SITE ID DAMAGED,General warning  signs DU Sticker Damaged,Prabat Kumat,MINOR,08/06/2026,08/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Prabhat Kumar Suresh Prasad
-50972,AUH,AUH3127,Class C,BATTERY,TEMPERATURE SENSOR,Battery Temperature sensor not working,Mohsinuddin Mohammed,MAJOR,19/08/2025,16/04/2026,Closed,CLOSED_UNIQUE,August-25,April-26,
+50972,AUH,AUH3127,Class C,BATTERY,TEMPERATURE SENSOR,Battery Temperature sensor not working,Mohsinuddin Mohammed,MAJOR,19/08/2025,30/11/2026,Closed,CLOSED_UNIQUE,August-25,November-26,
 14460,AUH,AUH3127,Class C,TI,TI - OTHERS,weather proffing ok,Ghaias Uddin Babar,MINOR,11/02/2025,11/02/2025,Closed,CLOSED_UNIQUE,February-25,February-25,Ghaias Uddin Babar
-100513,AUH,AUH3128,Class C,BATTERY,TEMPERATURE SENSOR,Delta Battery Temperature sensor not working,Mohsinuddin Mohammad,MAJOR,16/04/2026,,Open,KEEP_OPEN,April-26,,
+159848,AUH,AUH3127,Class C,TI,TI - OTHERS,weather proffing ok,Ghaias Uddin Babar,MINOR,30/11/2026,30/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Ghaias Uddin Babar
+100513,AUH,AUH3128,Class C,BATTERY,TEMPERATURE SENSOR,Delta Battery Temperature sensor not working,Mohsinuddin Mohammad,MAJOR,16/04/2026,30/11/2026,Closed,CLOSED_UNIQUE,April-26,November-26,
 100508,AUH,AUH3128,Class C,CIVIL,SHELTER ROOF REPAIR,sunshade not installed on site,Mohsinuddin Mohammad,MINOR,16/04/2026,20/04/2026,Closed,CLOSED_UNIQUE,April-26,April-26,
+159843,AUH,AUH3128,Class C,TI,TI - OTHERS,weather proffing ok,Ghaias Uddin Babar,MINOR,30/11/2026,30/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Ghaias Uddin Babar
 3174,AUH,AUH3129,Class C,DC SYSTEM,RECTIFIER DOOR PANEL BROKEN,DELTA DOOR DAMAGE TOOLS NOT ALLOWED,Raja Gurusamy,MAJOR,19/09/2024,06/02/2026,Closed,CLOSED_UNIQUE,September-24,February-26,
 97185,AUH,AUH3130,Class C,BATTERY,TEMPERATURE SENSOR,Vertiv R48-3000e3 Rectifier (outdoor)-Exciting battery temperature sensor probe has been shifeted on the IB2 temp 1 board,Girish Dongra Kotharkar,MAJOR,12/03/2026,12/03/2026,Closed,CLOSED_UNIQUE,March-26,March-26,Girish Dongra Kotharkar
 148123,AUH,AUH3130,Class C,OTHERS,PLANTATION,Dry leaves is on inside of the site (have been removed),Girish Dongra Kotharkar,MINOR,10/10/2026,10/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Girish Dongra Kotharkar
@@ -20842,7 +20862,14 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 28027,AUH,AUH3642,Class C,TI,TI - OTHERS,weatherproofing checked on antennas,Mohsinuddin Mohammad,MINOR,17/05/2025,17/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Mohsinuddin Mohammad
 28469,AUH,AUH3643,Class C,AWL,AWL BULB FAULTY,AWL Lamp stand broken,Ghaias Uddin Babar,MINOR,20/05/2025,21/10/2025,Closed,CLOSED_UNIQUE,May-25,October-25,
 104649,AUH,AUH3643,Class C,CIVIL,CIVIL - OTHERS,"Structure Foundation Anchor bolt washers and caps missing, no greased petro tape on bolts",Ghaias Uddin Babar,MINOR,06/05/2026,,Open,KEEP_OPEN,May-26,,
+159960,AUH,AUH3643,Class C,CIVIL,SHELTER BASE NEEDS REPAIRING,Site foundation minor damage ,Raja Gurusamy,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 28466,AUH,AUH3643,Class C,MDB,LABELLING MISSING,METER DB &MDB HAZARD sticker damaged (replaced 2 pcs),Ghaias Uddin Babar,MINOR,20/05/2025,20/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Ghaias Uddin Babar
+159964,AUH,AUH3643,Class C,OTHERS,GARBAGE,Garbage bag,Raja Gurusamy,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Raja Gurusamy
+159966,AUH,AUH3643,Class C,OTHERS,OTHERS,WD40,Raja Gurusamy,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Raja Gurusamy
+159968,AUH,AUH3643,Class C,OTHERS,OTHERS,Spray-Cleaning (Mr. Muscle),Raja Gurusamy,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Raja Gurusamy
+159969,AUH,AUH3643,Class C,OTHERS,OTHERS,Spray-Silver paint,Raja Gurusamy,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Raja Gurusamy
+159970,AUH,AUH3643,Class C,OTHERS,OTHERS,Spray-Gray paint,Raja Gurusamy,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Raja Gurusamy
+159963,AUH,AUH3643,Class C,SHELTER,SITE ID DAMAGED,Du sitcker fixed,Raja Gurusamy,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Raja Gurusamy
 28468,AUH,AUH3643,Class C,TI,BTS FILTER DAMAGE/MISSING,AMOD air filter damaged (filter replaced),Ghaias Uddin Babar,MINOR,20/05/2025,20/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Ghaias Uddin Babar
 68890,AUH,AUH3643,Class C,TI,TI - OTHERS,GSM Antenna weatherproffing checked done,Girish Dongra Kotharkar,MINOR,21/10/2025,21/10/2025,Closed,CLOSED_UNIQUE,October-25,October-25,Girish Dongra Kotharkar
 135049,AUH,AUH3644,Class C,BATTERY,TEMPERATURE SENSOR,Sensor cable not avil ,Raja Gurusamy,MAJOR,26/08/2026,,Open,KEEP_OPEN,August-26,,
@@ -20987,6 +21014,8 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 120761,AUH,AUH3681,Class C,SHELTER,SITE ID DAMAGED,need Hazard sticker  ( not Available W/H) ,Ghaias Uddin Babar,MINOR,09/07/2026,30/07/2026,Closed,CLOSED_UNIQUE,July-26,July-26,
 32060,AUH,AUH3681,Class C,TI,BTS FILTER DAMAGE/MISSING,AMOD air filter damaged (filter replaced),Ghaias Uddin Babar,MINOR,03/06/2025,03/06/2025,Closed,CLOSED_UNIQUE,June-25,June-25,Ghaias Uddin Babar
 120762,AUH,AUH3681,Class C,TI,TI - OTHERS,weather proofing check,Ghaias Uddin Babar,MINOR,09/07/2026,09/07/2026,Closed,CLOSED_UNIQUE,July-26,July-26,Ghaias Uddin Babar
+159952,AUH,AUH3683,Class C,OTHERS,PLANTATION,Site total coverd tree ,Raja Gurusamy,MINOR,30/11/2026,,Open,KEEP_OPEN,November-26,,
+159954,AUH,AUH3683,Class C,SHELTER,SITE ID DAMAGED,Du sitcker fixed,Raja Gurusamy,MINOR,30/11/2026,30/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Raja Gurusamy
 123092,AUH,AUH3684,Class C,BATTERY,TEMPERATURE SENSOR,Outdoor Vertiv 2000e3 rectifier temperature sensor faulty(CLOSED),Muhammad Sultan Safdar Hussain,MAJOR,16/07/2026,16/07/2026,Closed,CLOSED_UNIQUE,July-26,July-26,Muhammad Sultan Safdar Hussain
 123091,AUH,AUH3684,Class C,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,structure foundation epoxy paint peeling ,Muhammad Sultan Safdar Hussain,MINOR,16/07/2026,,Open,KEEP_OPEN,July-26,,
 40751,AUH,AUH3684,Class C,EXTERNAL ALARMS,EXTERNAL ALARMS - OTHERS,Rectifier alarms cable insulation damaged ( Fixed),Muhammad Sultan Safdar Hussain,MINOR,11/07/2025,11/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,Muhammad Sultan Safdar Hussain
@@ -21739,7 +21768,7 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 133996,AUH,AUH3981,Class C,SHELTER,SHELTER - OTHERS,Rectifier cable entry hole opened (FIXED),Muhammad Sultan Safdar Hussain,MINOR,22/08/2026,22/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Muhammad Sultan Safdar Hussain
 133994,AUH,AUH3981,Class C,SHELTER,SITE ID DAMAGED,SITE ID TAG DAMAGED (FIXED on Rectifier Door),Muhammad Sultan Safdar Hussain,MINOR,22/08/2026,22/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Muhammad Sultan Safdar Hussain
 104859,AUH,AUH3982,Class C,BATTERY,TEMPERATURE SENSOR,Battery Temperature sensor not working(Replaced),Mohsinuddin Mohammad,MAJOR,16/02/2026,16/02/2026,Closed,CLOSED_UNIQUE,February-26,February-26,Mohsinuddin Mohammad
-7871,AUH,AUH3982,Class C,CIVIL,SAFETY ROPE DAMAGED,Monopoel Safety wire corrision/Rusty,Ghaias Uddin Babar,MINOR,18/12/2024,,Open,KEEP_OPEN,December-24,,
+159974,AUH,AUH3982,Class C,CIVIL,SAFETY ROPE DAMAGED,Safty wire rusty,Raja Gurusamy,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 16282,AUH,AUH3982,Class C,MDB,MDB - OTHERS,Shade tube lights LED tube rod faulty (Replaced 4FT T8 LED tube rod 1PCs ),Girish Dongra Kotharkar,MINOR,25/02/2025,25/02/2025,Closed,CLOSED_UNIQUE,February-25,February-25,Girish Dongra Kotharkar
 16281,AUH,AUH3982,Class C,SHELTER,SITE ID DAMAGED,Site ID Tag damaged (Replaced),Girish Dongra Kotharkar,MINOR,25/02/2025,25/02/2025,Closed,CLOSED_UNIQUE,February-25,February-25,Girish Dongra Kotharkar
 50568,AUH,AUH3982,Class C,TI,TI - OTHERS,weather proofing ok,Ghaias Uddin Babar,MINOR,18/08/2025,18/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,Ghaias Uddin Babar
@@ -23331,7 +23360,7 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 26555,AUH,AUH6632,Class C,DC SYSTEM,NO BBU CABINET INSTALLED,Batteries not installed,Ghaias Uddin Babar,MINOR,08/05/2025,08/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,Ghaias Uddin Babar
 110505,AUH,AUH6632,Class C,FIRE SYSTEMS,FIRE EXTINGUISHER EXPIRED,FE Safety Sticker Used 2Pcs,Prabat Kumat,MINOR,02/06/2026,02/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Prabhat Kumar Suresh Prasad
 26556,AUH,AUH6632,Class C,TI,TI - OTHERS,Weather proofing ok,Ghaias Uddin Babar,MINOR,08/05/2025,08/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,
-50963,AUH,AUH7019,Class C,BATTERY,TEMPERATURE SENSOR,Battery Temperature sensor not working,Mohsinuddin Mohammed,MAJOR,19/08/2025,16/04/2026,Closed,CLOSED_UNIQUE,August-25,April-26,
+50963,AUH,AUH7019,Class C,BATTERY,TEMPERATURE SENSOR,Battery Temperature sensor not working,Mohsinuddin Mohammed,MAJOR,19/08/2025,30/11/2026,Closed,CLOSED_UNIQUE,August-25,November-26,
 127552,AUH,BLANK = NO CHANGE,Class C,AIR CONDITIONING,AC RELAY FAULTY,MDB AC unit Timer relay Faulty,blank = no change,MINOR,01/08/2026,26/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,
 141837,AUH,BLANK = NO CHANGE,Class C,AIR CONDITIONING,CONTROL PANEL FAULTY,AC  ABB Panal Setting Cant Change DU To Not Takeing Password,blank = no change,MAJOR,19/09/2026,25/09/2026,Closed,CLOSED_UNIQUE,September-26,September-26,
 138994,AUH,BLANK = NO CHANGE,Class B,BATTERY,BATTERY FAULTY,C&D200AH Battery Strings cell#2#3 is faulty.Cell#2#3 both string keep disconnected.,blank = no change,CRITICAL,11/09/2026,12/09/2026,Closed,CLOSED_UNIQUE,September-26,September-26,
@@ -23755,6 +23784,7 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 82067,DXB,DXB0475,Class C,OTHERS,OTHERS,"IXR-E FILTER FOUND DAMEGED,DURING PM REPLACED",Jagdish Kumar Veer Chand,MINOR,16/12/2025,16/12/2025,Closed,CLOSED_UNIQUE,December-25,December-25,Jagdish Kumar Veer Chand
 12505,DXB,DXB0476,Class C,DC SYSTEM,DC SYSTEM - OTHERS,APM30 BOTTOM GRILL FOUND ON FLOOR FIXED,Muhammad Altaf Qureshi,MINOR,28/01/2025,28/01/2025,Closed,CLOSED_UNIQUE,January-25,January-25,Muhammad Altaf Qureshi
 44125,DXB,DXB0476,Class C,OTHERS,OTHERS,TECH COOLER FAN & SAR-X FILTER HAS CLEANED,Jagdish Kumar Veer Chand,MINOR,24/07/2025,24/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,Jagdish Kumar Veer Chand
+159924,DXB,DXB0477,Class C,BATTERY,BATTERY MISSING,HUAWEI PS BATTRY BANK NOT INSTALD ,Mohammad Noman,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 83122,DXB,DXB0478,Class C,POWER METER,POWER METER NOT WORKING,PWR METER NOT WORKING IN 40F GSM ROOM,Nitin Kumar Kanwar Pal Singh,MINOR,22/12/2025,06/10/2026,Closed,CLOSED_UNIQUE,December-25,October-26,
 44121,DXB,DXB0480,Class C,OTHERS,OTHERS,APM30 IN TECH COOLER FAN HAS BEEN CLEANED,Jagdish Kumar Veer Chand,MINOR,24/07/2025,24/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,Jagdish Kumar Veer Chand
 110494,DXB,DXB0481,Class C,EXTERNAL ALARMS,NOT WORKING,ALARM NEED TO SHIFT 3G,Mohammad Noman,MINOR,02/06/2026,23/07/2026,Closed,CLOSED_UNIQUE,June-26,July-26,
@@ -25913,16 +25943,17 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 103698,DXB,DXB1299,Class C,CIVIL,SHELTER FLOOR NEEDS REPAIRING,ROOM FLOOR NEED TO REPAIR,Jagdish Kumar Veer Chand,MINOR,01/05/2026,,Open,KEEP_OPEN,May-26,,
 103695,DXB,DXB1299,Class C,CIVIL,SHELTER WALL NEEDS REPAINTING,"ROOM WALL FOUND WAER MARK , NEED TO REPAINT",Jagdish Kumar Veer Chand,MINOR,01/05/2026,,Open,KEEP_OPEN,May-26,,
 43532,DXB,DXB1299,Class C,SHELTER,SHELTER - OTHERS,ROX - TEC CLOSED BIG HOLES,Mohandass Paulraj,MINOR,22/07/2025,22/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,Mohandass Paulraj
-135943,DXB,DXB1300,Class C,AIR CONDITIONING,AC COMPRESSOR  FAULTY,AC2 COMPRESSOR TERMINALS FOUND BURN TEMRERILY FIXED/ NEED TO BE FIXED PROPERLY,Nitin Kumar Kanwar Pal Singh,MAJOR,31/08/2026,,Open,KEEP_OPEN,August-26,,
-135942,DXB,DXB1300,Class C,AIR CONDITIONING,AC FILTER REPLACED,BARD 3TON 2 AIR FILTERS NEED TO CHANGED / DAMAGED,Nitin Kumar Kanwar Pal Singh,MINOR,31/08/2026,,Open,KEEP_OPEN,August-26,,
+135943,DXB,DXB1300,Class C,AIR CONDITIONING,AC COMPRESSOR  FAULTY,AC2 COMPRESSOR TERMINALS FOUND BURN TEMRERILY FIXED/ NEED TO BE FIXED PROPERLY,Nitin Kumar Kanwar Pal Singh,MAJOR,31/08/2026,30/11/2026,Closed,CLOSED_UNIQUE,August-26,November-26,
+135942,DXB,DXB1300,Class C,AIR CONDITIONING,AC FILTER REPLACED,BARD 3TON 2 AIR FILTERS NEED TO CHANGED / DAMAGED,Nitin Kumar Kanwar Pal Singh,MINOR,31/08/2026,30/11/2026,Closed,CLOSED_UNIQUE,August-26,November-26,
 135945,DXB,DXB1300,Class C,CIVIL,SHELTER ROOF REPAIR,SHELTER NEEDS TO REPAINT,Nitin Kumar Kanwar Pal Singh,MINOR,31/08/2026,,Open,KEEP_OPEN,August-26,,
+159978,DXB,DXB1300,Class C,CIVIL,SHELTER WALL NEEDS REPAINTING,SHELTER INSIDE NEED TO REPAINT,Sachin George Varghese,MINOR,30/11/2026,,Open,KEEP_OPEN,November-26,,
 42328,DXB,DXB1300,Class C,EXTERNAL ALARMS,NOT WORKING,external alam not working main failure configure on rectifier main failure and oth ps alarm not configure seprately due to upeu card need to add,Muhammad Altaf Qureshi,MINOR,17/07/2025,26/02/2026,Closed,CLOSED_UNIQUE,July-25,February-26,
 42327,DXB,DXB1300,Class C,MDB,MDB - OTHERS,mdb cover found behind the bts cabinet fixed,Muhammad Altaf Qureshi,MINOR,17/07/2025,17/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,Muhammad Altaf Qureshi
 10629,DXB,DXB1300,Class C,SHELTER,DOOR SENSOR FAULTY,door sensor replaced,Naveen Chakoo,MINOR,15/01/2025,15/01/2025,Closed,CLOSED_UNIQUE,January-25,January-25,Naveen Chakoo
-135940,DXB,DXB1300,Class C,SHELTER,INTERNAL LIGHTING BULB FAULTY,SHELTER INTERNAL LIGHTS NOT WORKING DUE TO FIRE ,Nitin Kumar Kanwar Pal Singh,MINOR,31/08/2026,,Open,KEEP_OPEN,August-26,,
-135939,DXB,DXB1300,Class C,SHELTER,SHELTER - OTHERS,SHELTER FOUND FULLY BLACK DUE TO FIRE CLEANED AS MUCH AS POSSIBLE,Nitin Kumar Kanwar Pal Singh,MINOR,31/08/2026,,Open,KEEP_OPEN,August-26,,
+135940,DXB,DXB1300,Class C,SHELTER,INTERNAL LIGHTING BULB FAULTY,SHELTER INTERNAL LIGHTS NOT WORKING DUE TO FIRE ,Nitin Kumar Kanwar Pal Singh,MINOR,31/08/2026,30/11/2026,Closed,CLOSED_UNIQUE,August-26,November-26,
 10626,DXB,DXB1300,Class C,SHELTER,SHELTER - OTHERS,Roxtec closed,Naveen Chakoo,MINOR,15/01/2025,15/01/2025,Closed,CLOSED_UNIQUE,January-25,January-25,Naveen Chakoo
 135938,DXB,DXB1300,Class C,SHELTER,SHELTER - OTHERS,ROXTEC FOUND OPEN / FOAM SPRAY,Nitin Kumar Kanwar Pal Singh,MINOR,31/08/2026,31/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Nitin Kumar Kanwar Pal Singh
+135939,DXB,DXB1300,Class C,SHELTER,SHELTER - OTHERS,SHELTER FOUND FULLY BLACK DUE TO FIRE CLEANED AS MUCH AS POSSIBLE,Nitin Kumar Kanwar Pal Singh,MINOR,31/08/2026,30/11/2026,Closed,CLOSED_UNIQUE,August-26,November-26,
 10628,DXB,DXB1300,Class C,SHELTER,SITE ID DAMAGED,Site ID placed ( shelter door),Naveen Chakoo,MINOR,15/01/2025,15/01/2025,Closed,CLOSED_UNIQUE,January-25,January-25,Naveen Chakoo
 148759,DXB,DXB1302,Class C,AIR CONDITIONING,AC FAN FAULTY,"AC1 BARD 3T  FOUND BLOWER AND FAN MOTOR DISCONNECTED CONDITION, NEED TO CHECK",Vishnumon Thyagarajan,MAJOR,12/10/2026,,Open,KEEP_OPEN,October-26,,
 47206,DXB,DXB1302,Class C,AIR CONDITIONING,AIR CONDITIONING - OTHERS,ac 1 gas leakage zero gas need to rectfy value leakage fixed and gas refilled,Muhammad Altaf Qureshi,MINOR,05/08/2025,05/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,Muhammad Altaf Qureshi
@@ -27698,7 +27729,7 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 49389,DXB,DXB1634,Class B,AWL,AWL BULB FAULTY,AWL STANDBY BULB FAULTY,Vishnumon Thyagarajan,MAJOR,13/08/2025,20/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,
 49387,DXB,DXB1634,Class B,AWL,AWL CONTROL PANEL FAULTY,AWL ALARM NOT REPORTING,Vishnumon Thyagarajan,MAJOR,13/08/2025,23/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,
 49388,DXB,DXB1634,Class B,AWL,AWL PHOTOCELL FAULTY,"AWL PHOTOCELL PORT NOT RESPONDING, BULB WORKING CONTINUOUSLY, NEED TO CHECK BOARD",Vishnumon Thyagarajan,MINOR,13/08/2025,20/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,
-27446,DXB,DXB1634,Class B,BATTERY,TEMPERATURE SENSOR,BATTERY SENSOR NOT ACCESSABLE,Vishnumon Thyagarajan,CRITICAL,12/05/2025,27/08/2026,Closed,CLOSED_UNIQUE,May-25,August-26,
+27446,DXB,DXB1634,Class B,BATTERY,TEMPERATURE SENSOR,BATTERY SENSOR NOT ACCESSABLE,Vishnumon Thyagarajan,CRITICAL,12/05/2025,30/11/2026,Closed,CLOSED_UNIQUE,May-25,November-26,
 109606,DXB,DXB1634,Class B,CIVIL,BOUNDARY WALL PAINT WORK,BOUNDARY WALL NEED REPAINTING,Vishnumon Thyagarajan,MINOR,22/05/2026,14/07/2026,Closed,CLOSED_UNIQUE,May-26,July-26,
 135288,DXB,DXB1634,Class B,CIVIL,GROUND LEVELING,FEW CABLES NEED TO BE UNDERGROUNDED,Vishnumon Thyagarajan,MINOR,27/08/2026,,Open,KEEP_OPEN,August-26,,
 94809,DXB,DXB1634,Class B,CIVIL,GUIDE WIRE DAMAGED,barbed wire and stands need paint work,Muhammad Altaf Qureshi,MINOR,21/02/2026,16/03/2026,Closed,CLOSED_UNIQUE,February-26,March-26,
@@ -27707,7 +27738,7 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 135291,DXB,DXB1634,Class B,CIVIL,SHELTER WALL NEEDS REPAINTING,"SHELTER PAINT FADED, NEED REPAINTING",Vishnumon Thyagarajan,MINOR,27/08/2026,,Open,KEEP_OPEN,August-26,,
 77052,DXB,DXB1634,Class B,FIRE SYSTEMS,FIRE SYSTEMS - OTHERS,FE SEAL REPLACED,Sachin George Varghese,MINOR,24/11/2025,24/11/2025,Closed,CLOSED_UNIQUE,November-25,November-25,Sachin George Varghese
 94814,DXB,DXB1634,Class B,OTHERS,GARBAGE,herbs garbage removed from yard,Muhammad Altaf Qureshi,MINOR,21/02/2026,21/02/2026,Closed,CLOSED_UNIQUE,February-26,February-26,Muhammad Altaf Qureshi
-109614,DXB,DXB1634,Class B,OTHERS,PLANTATION,PLANTS AND GARBAGE REMOVED,Vishnumon Thyagarajan,MINOR,22/05/2026,22/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,Vishnumon Thyagarajan
+159982,DXB,DXB1634,Class B,OTHERS,PLANTATION,SMALL PLANTS IN COMPOUND REMOVED,Sachin George Varghese,MINOR,30/11/2026,30/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Sachin George Varghese
 109612,DXB,DXB1634,Class B,SHELTER,SHELTER - OTHERS,"ROXTEC WAS OPEN, CLOSED",Vishnumon Thyagarajan,MINOR,22/05/2026,22/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,Vishnumon Thyagarajan
 135293,DXB,DXB1634,Class B,SHELTER,SHELTER - OTHERS,"ROXTEC WAS OPEN, CLOSED",Vishnumon Thyagarajan,MINOR,27/08/2026,27/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Vishnumon Thyagarajan
 13586,DXB,DXB1634,Class B,SHELTER,SITE ID DAMAGED,DU STICKER ON MAIN GATE REPLACED,Sachin George Varghese,MINOR,04/02/2025,04/02/2025,Closed,CLOSED_UNIQUE,February-25,February-25,Sachin George Varghese
@@ -32521,13 +32552,16 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 117200,DXB,DXB2599,Class C,TI,TI - OTHERS,srar-x air filter missing installed,Muhammad Altaf Qureshi,MINOR,27/06/2026,27/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Muhammad Altaf Qureshi
 117203,DXB,DXB2599,Class C,TI,TI - OTHERS,bts hole refilled with foam spray,Muhammad Altaf Qureshi,MINOR,27/06/2026,27/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Muhammad Altaf Qureshi
 91330,DXB,DXB2600,Class B,AIR CONDITIONING,AIR CONDITIONING - OTHERS,THERMOSTAT INSTALLED,Sachin George Varghese,MINOR,02/02/2026,02/02/2026,Closed,CLOSED_UNIQUE,February-26,February-26,Sachin George Varghese
+159985,DXB,DXB2600,Class B,AWL,AWL CABLING DAMAGED,AWL CABLE ON TOWER DAMAGE NEED TO CHECK,Sachin George Varghese,MAJOR,30/11/2026,,Open,KEEP_OPEN,November-26,,
 127691,DXB,DXB2600,Class B,CIVIL,BOUNDARY WALL PAINT WORK,boundary wall need to repainting reqd,Naveen Chacko,MINOR,01/08/2026,25/09/2026,Closed,CLOSED_UNIQUE,August-26,September-26,
 106199,DXB,DXB2600,Class B,CIVIL,"MAIN GATE LOCK, HINGES, AND ALIGNMENT NEED REPAIRING",MAIN GATE HINGES FOUNDATIONFOUND DAMAGED NEED TO REPAIR,Sachin George Varghese,MAJOR,12/05/2026,25/09/2026,Closed,CLOSED_UNIQUE,May-26,September-26,
 106200,DXB,DXB2600,Class B,CIVIL,SHELTER WALL NEEDS REPAINTING,SHELTER INTERIOR INTERIOR & EXTERIOR FOUND RUSTY,Sachin George Varghese,MINOR,12/05/2026,25/09/2026,Closed,CLOSED_UNIQUE,May-26,September-26,
 127690,DXB,DXB2600,Class B,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,tower foundation needs  repainting reqd,Naveen Chacko,MINOR,01/08/2026,25/09/2026,Closed,CLOSED_UNIQUE,August-26,September-26,
 13321,DXB,DXB2600,Class B,FIRE SYSTEMS,FIRE SYSTEMS - OTHERS,FE STICKER REPLACED,Vishnumon Thyagarajan,MINOR,01/02/2025,01/02/2025,Closed,CLOSED_UNIQUE,February-25,February-25,Vishnumon Thyagarajan
+159986,DXB,DXB2600,Class B,FIRE SYSTEMS,FIRE SYSTEMS - OTHERS,FE STICKER REPLACED,Sachin George Varghese,MINOR,30/11/2026,30/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Sachin George Varghese
+159987,DXB,DXB2600,Class B,FIRE SYSTEMS,FIRE SYSTEMS - OTHERS,FE SEAL REPLACED,Sachin George Varghese,MINOR,30/11/2026,30/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Sachin George Varghese
 127695,DXB,DXB2600,Class B,MDB,AC POWER CABLE,Damage to the main power cable insulation was and has been repaired.,Naveen Chacko,MAJOR,01/08/2026,01/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Naveen Chacko
-127689,DXB,DXB2600,Class B,OTHERS,PLANTATION,plants and garbagges around the site ( cleared ),Naveen Chacko,MINOR,01/08/2026,01/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Naveen Chacko
+159984,DXB,DXB2600,Class B,OTHERS,PLANTATION,SMALL PLANTS IN COMPOUND REMOVED,Sachin George Varghese,MINOR,30/11/2026,30/11/2026,Closed,CLOSED_UNIQUE,November-26,November-26,Sachin George Varghese
 91325,DXB,DXB2600,Class B,POWER METER,POWER METER CABLES ARE DAMANGED,MAIN DEVA POWER CABLE INSULATION DAMAGE,Sachin George Varghese,MAJOR,02/02/2026,12/05/2026,Closed,CLOSED_UNIQUE,February-26,May-26,
 127688,DXB,DXB2600,Class B,SHELTER,SHELTER - OTHERS,roxtec closed,Naveen Chacko,MINOR,01/08/2026,01/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Naveen Chacko
 127693,DXB,DXB2600,Class B,SHELTER,SHELTER - OTHERS,Cable entery closed,Naveen Chacko,MINOR,01/08/2026,01/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Naveen Chacko
@@ -32625,8 +32659,8 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 37567,DXB,DXB2606,Class A,AIR CONDITIONING,AIR CONDITIONING - OTHERS,ac 1 found not working troubleshooting wire issue in hvac panel fixed,Muhammad Altaf Qureshi,MINOR,01/07/2025,01/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,Muhammad Altaf Qureshi
 104326,DXB,DXB2606,Class A,AIR CONDITIONING,AIR CONDITIONING - OTHERS,"AC1 NOT  COOLING DUE TO OIL BLOCKAGE, NEED TO FLUSH THE PIPE AND VACCOUMING",Vishnumon Thyagarajan,MINOR,04/05/2026,13/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,
 118318,DXB,DXB2606,Class A,AIR CONDITIONING,AIR CONDITIONING - OTHERS,BOTH ACS BACK COVERS FOUND RUSTY NOW REPAINTED,Nitin Kumar Kanwar Pal Singh,MINOR,01/07/2026,01/07/2026,Closed,CLOSED_UNIQUE,July-26,July-26,Nitin Kumar Kanwar Pal Singh
-146380,DXB,DXB2606,Class A,AIR CONDITIONING,OUTDOOR AC CONDENSER MOTOR FAULTY,BOTH AC CONDENSOR FAN MOTOR  HAVE BARING PLAY,Vishnumon Thyagarajan,CRITICAL,03/10/2026,07/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,
-146382,DXB,DXB2606,Class A,BATTERY,LOW CAPACITY,"REQUIRED MORE BATTERY STRING FOR BETTER BACKUP(3 STRING 200AH BATTERY, 155A LOAD)",Vishnumon Thyagarajan,MAJOR,03/10/2026,,Open,KEEP_OPEN,October-26,,
+160005,DXB,DXB2606,Class A,AIR CONDITIONING,OUTDOOR AC CONDENSER MOTOR FAULTY,BOTH AC CONDENSOR FAN MOTOR  HAVE BARING PLAY,Vishnumon Thyagarajan,CRITICAL,01/12/2026,,Open,KEEP_OPEN,December-26,,
+160006,DXB,DXB2606,Class A,BATTERY,LOW CAPACITY,"REQUIRED MORE BATTERY STRING FOR BETTER BACKUP(3 STRING 200AH BATTERY, 155A LOAD)",Vishnumon Thyagarajan,CRITICAL,01/12/2026,,Open,KEEP_OPEN,December-26,,
 104323,DXB,DXB2606,Class A,CIVIL,BOUNDARY WALL DAMAGED,"BOUNDARY WALL HAVE MINOR DAMAGES, NEED TO REPAIR",Vishnumon Thyagarajan,MINOR,04/05/2026,01/07/2026,Closed,CLOSED_UNIQUE,May-26,July-26,
 135899,DXB,DXB2606,Class A,CIVIL,BOUNDARY WALL PAINT WORK,BOUNDARY WALL NEED TO REPAINT & REPAIR,Jagdish Kumar Veer Chand,MINOR,31/08/2026,16/09/2026,Closed,CLOSED_UNIQUE,August-26,September-26,
 54749,DXB,DXB2606,Class A,CIVIL,CABLE TRAY DAMAGED,CABLE TRAY COVERS NEED TO FIX PROPERLY,Nitin Kumar Kanwar Pal Singh,MINOR,01/09/2025,03/11/2025,Closed,CLOSED_UNIQUE,September-25,November-25,
@@ -34383,21 +34417,21 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 150517,DXB,DXB3129,Class A,AIR CONDITIONING,AC CAPACITOR FAULTY,"AC1 BARD 3T CAPACITOR FAULTY, REPLACED",Vishnumon Thyagarajan,MAJOR,20/10/2026,20/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Vishnumon Thyagarajan
 55089,DXB,DXB3129,Class A,AIR CONDITIONING,AC FILTER REPLACED,BARD 3TON AC-2 AIR FILTER CHANGED,Nitin Kumar Kanwar Pal Singh,MAJOR,02/09/2025,02/09/2025,Closed,CLOSED_UNIQUE,September-25,September-25,Nitin Kumar Kanwar Pal Singh
 18179,DXB,DXB3129,Class A,AIR CONDITIONING,AC GAS REFILLING,A/C #1 GAS REFILLED,Sachin George Varghese,MAJOR,11/03/2025,11/03/2025,Closed,CLOSED_UNIQUE,March-25,March-25,Sachin George Varghese
-150512,DXB,DXB3129,Class A,AIR CONDITIONING,INDOOR AC BLOWER MOTOR FAULTY,BARD 3T BOTH AC BLOWER MOTOR HAVE BARING PLAY,Vishnumon Thyagarajan,CRITICAL,20/10/2026,31/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,SRT Team
+160015,DXB,DXB3129,Class A,AIR CONDITIONING,INDOOR AC BLOWER MOTOR FAULTY,BARD 3T BOTH AC BLOWER MOTOR HAVE BARING PLAY,Vishnumon Thyagarajan,CRITICAL,01/12/2026,,Open,KEEP_OPEN,December-26,,
 55085,DXB,DXB3129,Class A,BATTERY,AGED BATTERY,NARADA 200AH ALL 7 STRINGS EXPIRED IN PS - 1 & 2 MFG-01/09/2020,Nitin Kumar Kanwar Pal Singh,CRITICAL,02/09/2025,10/01/2026,Closed,CLOSED_UNIQUE,September-25,January-26,
 55086,DXB,DXB3129,Class A,BATTERY,WEAK BATTERY,NARADA 200AH 6NOS BATT. WEAK IN PS-1,Nitin Kumar Kanwar Pal Singh,CRITICAL,02/09/2025,10/01/2026,Closed,CLOSED_UNIQUE,September-25,January-26,
 38439,DXB,DXB3129,Class A,CIVIL,BOUNDARY WALL DAMAGED,boundary wall need to paint work,Muhammad Altaf Qureshi,MINOR,04/07/2025,26/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,CW TEAM
-150508,DXB,DXB3129,Class A,CIVIL,BOUNDARY WALL PAINT WORK,"BOUNDARY WALL PAINT DAMAGE, NEED REPAINT",Vishnumon Thyagarajan,MINOR,20/10/2026,,Open,KEEP_OPEN,October-26,,
+160010,DXB,DXB3129,Class A,CIVIL,BOUNDARY WALL PAINT WORK,"BOUNDARY WALL PAINT DAMAGE, NEED REPAINT",Vishnumon Thyagarajan,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 55082,DXB,DXB3129,Class A,CIVIL,CIVIL - OTHERS,ALL CABLES NEED PROPER GROUNDING  OUTSIDE THE SHELTER,Nitin Kumar Kanwar Pal Singh,MINOR,02/09/2025,05/11/2025,Closed,CLOSED_UNIQUE,September-25,November-25,
-150515,DXB,DXB3129,Class A,CIVIL,GROUND LEVELING,BOUNDARY NEEDS GRAVELING,Vishnumon Thyagarajan,MINOR,20/10/2026,,Open,KEEP_OPEN,October-26,,
+160019,DXB,DXB3129,Class A,CIVIL,GROUND LEVELING,BOUNDARY NEEDS GRAVELING,Vishnumon Thyagarajan,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 72034,DXB,DXB3129,Class A,CIVIL,GUIDE WIRE DAMAGED,"GUIDE CABLES SOME WERE FOUND CUTT AND DAMAGE, and UG CABLES NOT GROUND LEVELING",Mohandass Paulraj,MINOR,04/11/2025,03/01/2026,Closed,CLOSED_UNIQUE,November-25,January-26,
-150524,DXB,DXB3129,Class A,CIVIL,SHELTER PADLOCK HOOK IS CUT,SHELTER PADLOCK HOOK IS CUT,Vishnumon Thyagarajan,MAJOR,20/10/2026,,Open,KEEP_OPEN,October-26,,
-150514,DXB,DXB3129,Class A,CIVIL,SHELTER ROOF REPAIR,SHELTER ROOF HAVE  RUSTY AND CRACKS,Vishnumon Thyagarajan,MAJOR,20/10/2026,,Open,KEEP_OPEN,October-26,,
+160018,DXB,DXB3129,Class A,CIVIL,SHELTER PADLOCK HOOK IS CUT,SHELTER PADLOCK HOOK CUT,Vishnumon Thyagarajan,MAJOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+160017,DXB,DXB3129,Class A,CIVIL,SHELTER ROOF REPAIR,SHELTER ROOF HAVE MINOR  RUSTY AND CRACKS,Vishnumon Thyagarajan,MAJOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 38440,DXB,DXB3129,Class A,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,tower foundation and tower paint work required,Muhammad Altaf Qureshi,MINOR,04/07/2025,26/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,CW TEAM
-150509,DXB,DXB3129,Class A,CIVIL,TOWER STRUCTURE PAINT IS EXFOLIATED,"MONOPOLE PAINT EXFOLIATED, NEED REPAINTING",Vishnumon Thyagarajan,MINOR,20/10/2026,,Open,KEEP_OPEN,October-26,,
+160011,DXB,DXB3129,Class A,CIVIL,TOWER STRUCTURE PAINT IS EXFOLIATED,"MONOPOLE PAINT EXFOLIATED, NEED REPAINTING",Vishnumon Thyagarajan,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 55088,DXB,DXB3129,Class A,EXTERNAL ALARMS,NOT WORKING,MAIN GATE OPEN AND AWL ALARMS NOT WORKING NEED TO CHECK,Nitin Kumar Kanwar Pal Singh,CRITICAL,02/09/2025,10/09/2025,Closed,CLOSED_UNIQUE,September-25,September-25,
 150518,DXB,DXB3129,Class A,FIRE SYSTEMS,FIRE SYSTEMS - OTHERS,FE STICKER REPLACED,Vishnumon Thyagarajan,MINOR,20/10/2026,20/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Vishnumon Thyagarajan
-150511,DXB,DXB3129,Class A,OTHERS,GARBAGE,PLANTS AND GARBAGES REMOVED FROM BOUNDARY,Vishnumon Thyagarajan,MINOR,20/10/2026,20/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Vishnumon Thyagarajan
+160013,DXB,DXB3129,Class A,OTHERS,GARBAGE,PLANTS AND GARBAGES REMOVED FROM BOUNDARY,Vishnumon Thyagarajan,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Vishnumon Thyagarajan
 97531,DXB,DXB3129,Class A,OTHERS,OTHERS,Hazard sticker placed,Naveen Chacko,MINOR,13/03/2026,13/03/2026,Closed,CLOSED_UNIQUE,March-26,March-26,Naveen Chacko
 97525,DXB,DXB3129,Class A,OTHERS,PLANTATION,plants and garbagges around the site ( cleared ),Naveen Chacko,MINOR,13/03/2026,13/03/2026,Closed,CLOSED_UNIQUE,March-26,March-26,Naveen Chacko
 72036,DXB,DXB3129,Class A,POWER METER,POWER METER CABLES ARE DAMANGED,POWER METER MAIN CABLES BLUE PHASE FOUND DAMAGE,Mohandass Paulraj,MAJOR,04/11/2025,12/12/2025,Closed,CLOSED_UNIQUE,November-25,December-25,
@@ -34594,15 +34628,18 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 71366,DXB,DXB3148,Class A,AIR CONDITIONING,AIR CONDITIONING - OTHERS,THERMOSTATE INSTALLED,Sachin George Varghese,MINOR,30/10/2025,30/10/2025,Closed,CLOSED_UNIQUE,October-25,October-25,Sachin George Varghese
 58337,DXB,DXB3148,Class A,AIR CONDITIONING,OUTDOOR AC CONDENSER MOTOR FAULTY,both ac condensor found damage from in side,Muhammad Altaf Qureshi,CRITICAL,15/09/2025,26/09/2025,Closed,CLOSED_UNIQUE,September-25,September-25,
 28377,DXB,DXB3148,Class A,AWL,AWL BULB FAULTY,AWL STANDBY BULBE FAULTY CAN'T ACCESS TO BULBE LADDER IS BLOCKRD BY MICROWAVE,Sachin George Varghese,MAJOR,19/05/2025,30/05/2025,Closed,CLOSED_UNIQUE,May-25,May-25,SRT Team
-146312,DXB,DXB3148,Class A,BATTERY,AGED BATTERY,NARADA 200AH ALL 32 BATT. AGED IN BOTH PWR SYSTEMS -MFG 01/09/2020,Nitin Kumar Kanwar Pal Singh,MAJOR,03/10/2026,,Open,KEEP_OPEN,October-26,,
-146309,DXB,DXB3148,Class A,CIVIL,BOUNDARY WALL DAMAGED,BOUNDARY WALLS NEED TO REPAINT AND REPAIR ,Nitin Kumar Kanwar Pal Singh,MINOR,03/10/2026,,Open,KEEP_OPEN,October-26,,
+159911,DXB,DXB3148,Class A,BATTERY,AGED BATTERY,NARADA 200AH ALL 32 BATT. AGED IN BOTH PWR SYSTEMS -MFG 01/09/2020,Nitin Kumar Kanwar Pal Singh,CRITICAL,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159906,DXB,DXB3148,Class A,CIVIL,BOUNDARY WALL DAMAGED,BOUNDARY WALLS NEED TO REPAINT AND REPAIR ,Nitin Kumar Kanwar Pal Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 133591,DXB,DXB3148,Class A,CIVIL,BOUNDARY WALL PAINT WORK,boundary wall need to repainting reqd,Naveen Chacko,MINOR,21/08/2026,,Open,KEEP_OPEN,August-26,,
-146310,DXB,DXB3148,Class A,CIVIL,SHELTER BASE NEEDS REPAIRING,SHELTER BASE AND CABLE LADDER BASE NEEDS REPAINT,Nitin Kumar Kanwar Pal Singh,MINOR,03/10/2026,,Open,KEEP_OPEN,October-26,,
-146311,DXB,DXB3148,Class A,CIVIL,SHELTER ROOF REPAIR,SHELTER ROOF MINOR RUSTY / NEEDS TO BE REPAINT,Nitin Kumar Kanwar Pal Singh,MAJOR,03/10/2026,,Open,KEEP_OPEN,October-26,,
-146315,DXB,DXB3148,Class A,EXTERNAL ALARMS,NOT WORKING,"DC LV,HV AND LBD ALARMS ARE NOT CONFIG",Nitin Kumar Kanwar Pal Singh,CRITICAL,03/10/2026,08/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,SRT Team
+159908,DXB,DXB3148,Class A,CIVIL,CABLE TRAY DAMAGED,CABLE LADDER BASE NEEDS REPAINT,Nitin Kumar Kanwar Pal Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159913,DXB,DXB3148,Class A,CIVIL,CIVIL - OTHERS,BOTH PWR SYSTEMS ARE FOUND TILTED,Nitin Kumar Kanwar Pal Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159907,DXB,DXB3148,Class A,CIVIL,SHELTER BASE NEEDS REPAIRING,SHELTER BASE NEEDS REPAINT,Nitin Kumar Kanwar Pal Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159910,DXB,DXB3148,Class A,CIVIL,SHELTER ROOF REPAIR,SHELTER ROOF MINOR RUSTY / NEEDS TO BE REPAINT,Nitin Kumar Kanwar Pal Singh,MAJOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159909,DXB,DXB3148,Class A,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,MONOPOLE BASE NEEDS REPAINT,Nitin Kumar Kanwar Pal Singh,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159912,DXB,DXB3148,Class A,EXTERNAL ALARMS,NOT WORKING,"DC LV,HV AND LBD ALARMS ARE NOT CONFIG",Nitin Kumar Kanwar Pal Singh,CRITICAL,01/12/2026,,Open,KEEP_OPEN,December-26,,
 76469,DXB,DXB3148,Class A,FIRE SYSTEMS,FIRE SYSTEMS - OTHERS,FE STICKER REPLACED,Sachin George Varghese,MINOR,21/11/2025,21/11/2025,Closed,CLOSED_UNIQUE,November-25,November-25,Sachin George Varghese
 146313,DXB,DXB3148,Class A,MDB,MDB - OTHERS,"HAZARD STICKER CHANGED ON PMTR DB ,MDB, ATB",Nitin Kumar Kanwar Pal Singh,MINOR,03/10/2026,03/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Nitin Kumar Kanwar Pal Singh
-58340,DXB,DXB3148,Class A,OTHERS,GARBAGE,garbage removed from yard,Muhammad Altaf Qureshi,MINOR,15/09/2025,15/09/2025,Closed,CLOSED_UNIQUE,September-25,September-25,Muhammad Altaf Qureshi
+159905,DXB,DXB3148,Class A,OTHERS,GARBAGE,ETC TEAM INTALLED DB AND GARBAGE THROW UNDER THE DU SHELTER / NOW REMOVED,Nitin Kumar Kanwar Pal Singh,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Nitin Kumar Kanwar Pal Singh
 146308,DXB,DXB3148,Class A,SHELTER,EXTERNAL LIGHTING BULB FAULTY,SHELTER EXTERNAL BULB FOUND FAULTY/ CHANGED,Nitin Kumar Kanwar Pal Singh,MINOR,03/10/2026,03/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Nitin Kumar Kanwar Pal Singh
 133589,DXB,DXB3148,Class A,SHELTER,SHELTER - OTHERS,Cable entery closed,Naveen Chacko,MINOR,21/08/2026,21/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Naveen Chacko
 146314,DXB,DXB3148,Class A,SHELTER,SHELTER - OTHERS,CABLE ENTERY CLOSED BY FOAM SPRAY ( OUTSIDE SHELTER AND OUTSIDE),Nitin Kumar Kanwar Pal Singh,MINOR,03/10/2026,03/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Nitin Kumar Kanwar Pal Singh
@@ -35864,8 +35901,11 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 45855,DXB,DXB3258,Class C,SHELTER,SITE ID DAMAGED,Site ID Placed,Naveen Chacko,MINOR,31/07/2025,31/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,Naveen Chacko Chacko Valliyarayil Joseph
 86641,DXB,DXB3261,Class A,AIR CONDITIONING,AC FILTER REPLACED,BARD 3T ACU FILTERS FOUND DAMAGED- REPLAED-2,Mohandass Paulraj,MAJOR,13/01/2026,13/01/2026,Closed,CLOSED_UNIQUE,January-26,January-26,Mohandass Paulraj
 86642,DXB,DXB3261,Class A,AIR CONDITIONING,AIR CONDITIONING - OTHERS,THERMOSTAT SWITCH INSTALLED,Mohandass Paulraj,MINOR,13/01/2026,13/01/2026,Closed,CLOSED_UNIQUE,January-26,January-26,Mohandass Paulraj
-86637,DXB,DXB3261,Class A,BATTERY,AGED BATTERY,"PS1 4 STRINGS, PS2 3 STRINGS NARADA 200AH BATTERIES AGED(08.05.2020), LOAD 12VDC PER CELL",Mohandass Paulraj,MAJOR,13/01/2026,,Open,KEEP_OPEN,January-26,,
+159894,DXB,DXB3261,Class A,BATTERY,AGED BATTERY,"PS1 4 STRINGS, PS2 3 STRINGS NARADA 200AH BATTERIES AGED(08.05.2020), LOAD 12VDC PER CELL ",Mohandass Paulraj,CRITICAL,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159898,DXB,DXB3261,Class A,CIVIL,CABLE TRAY DAMAGED,CABLE TRAY DAMAGED NEED TO FIX,Mohandass Paulraj,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 86638,DXB,DXB3261,Class A,CIVIL,SHELTER ROOF REPAIR,SHELTER SOME WERE RUSTY PAINT WORK REQ,Mohandass Paulraj,MAJOR,13/01/2026,,Open,KEEP_OPEN,January-26,,
+159895,DXB,DXB3261,Class A,CIVIL,SHELTER WALL NEEDS REPAINTING,SHELTER SOME WERE RUSTY PAINT WORK REQ,Mohandass Paulraj,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159901,DXB,DXB3261,Class A,MDB,MDB - OTHERS,HAZARD STICKER PASTE 2,Mohandass Paulraj,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Mohandass Paulraj
 11411,DXB,DXB3261,Class A,SHELTER,SITE ID DAMAGED,DU ID PLACED AT SHELTER,Muhammad Altaf Qureshi,MINOR,21/01/2025,21/01/2025,Closed,CLOSED_UNIQUE,January-25,January-25,Muhammad Altaf Qureshi
 103704,DXB,DXB3262,Class C,AIR CONDITIONING,AIR CONDITIONING - OTHERS,"ACU-1 COMPRESURE FOUND RUSTY, DURING PM BLACK PAINTED",Jagdish Kumar Veer Chand,MINOR,01/05/2026,01/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,Jagdish Kumar Veer Chand
 103705,DXB,DXB3262,Class C,EXTERNAL ALARMS,NOT WORKING,BATTERY DISCONNECTED ALARM & FIRE ALARM NOT REPORTED,Jagdish Kumar Veer Chand,MINOR,01/05/2026,,Open,KEEP_OPEN,May-26,,
@@ -36508,6 +36548,7 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 107246,DXB,DXB3654,Class C,BATTERY,TEMPERATURE SENSOR,VERTIV PS BATTERY TEMP SENSOR INSTALED IN IB T1 ,Sachin George Varghese,MAJOR,14/05/2026,14/05/2026,Closed,CLOSED_UNIQUE,May-26,May-26,Sachin George Varghese
 107248,DXB,DXB3654,Class C,CIVIL,SHELTER BASE NEEDS REPAIRING,SITE FOUNDATION PAINT DAMAGE NEED TO REPAIR,Sachin George Varghese,MINOR,14/05/2026,,Open,KEEP_OPEN,May-26,,
 48985,DXB,DXB3654,Class C,DC SYSTEM,RECTIFIER MODULE FAULTY,VERTIV PS 1NOS FAULTY MODULE REMOVED,Vishnumon Thyagarajan,MINOR,11/08/2025,11/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,Vishnumon Thyagarajan
+159919,DXB,DXB3654,Class C,MDB,MDB - OTHERS,HAZARD STICKER PASTED ON GAMA DB,Nitin Kumar Kanwar Pal Singh,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Nitin Kumar Kanwar Pal Singh
 48983,DXB,DXB3654,Class C,SHELTER,SITE ID DAMAGED,DU STICKER REPLACED,Vishnumon Thyagarajan,MINOR,11/08/2025,11/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,Vishnumon Thyagarajan
 123883,DXB,DXB3656,Class C,BATTERY,TEMPERATURE SENSOR,temprature sonsor need to install and configure,Muhammad Altaf Qureshi,MAJOR,20/07/2026,,Open,KEEP_OPEN,July-26,,
 123886,DXB,DXB3656,Class C,DC SYSTEM,DC SYSTEM - OTHERS,vertiv rectifier 1 module not working repair and fixed,Muhammad Altaf Qureshi,MINOR,20/07/2026,20/07/2026,Closed,CLOSED_UNIQUE,July-26,July-26,Muhammad Altaf Qureshi
@@ -36867,6 +36908,7 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 132541,DXB,DXB5007,Class A,SHELTER,SHELTER - OTHERS,Cable entery closed,Naveen Chacko,MINOR,18/08/2026,18/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Naveen Chacko
 150667,DXB,DXB5007,Class A,SHELTER,SITE ID DAMAGED,DU STICKER ON SHELTER REPLACED,Sachin George Varghese,MINOR,21/10/2026,21/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Sachin George Varghese
 100116,DXB,DXB5007,Class A,TI,TI - OTHERS,if cable routing not proper fixed with ties,Muhammad Altaf Qureshi,MINOR,15/04/2026,15/04/2026,Closed,CLOSED_UNIQUE,April-26,April-26,Muhammad Altaf Qureshi
+159990,DXB,DXB5008,Class A,AIR CONDITIONING,AC CAPACITOR FAULTY,A/C 4 BLOWER MOTOR CAPACITOR FAULTY REPLACED,Sachin George Varghese,MAJOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Sachin George Varghese
 22934,DXB,DXB5008,Class A,AIR CONDITIONING,AC FILTER REPLACED,ACU1 and ACU3 BARD 3T Filter replaced,Suneesh Suresh,MAJOR,12/04/2025,12/04/2025,Closed,CLOSED_UNIQUE,April-25,April-25,Suneesh Suresh
 141900,DXB,DXB5008,Class A,AIR CONDITIONING,AC RELAY FAULTY,A/C #4 1NOS CONDENSOR FAN MOTOR HAVE ABNORMEL SOUND,Sachin George Varghese,MAJOR,19/09/2026,19/09/2026,Closed,CLOSED_UNIQUE,September-26,September-26,Sachin George Varghese
 33333,DXB,DXB5008,Class A,AIR CONDITIONING,AC UNIT BACK COVER INSULATION,ACU1 BACK COVER INSULATION FIXED,Mohandass Paulraj,MAJOR,11/06/2025,11/06/2025,Closed,CLOSED_UNIQUE,June-25,June-25,Mohandass Paulraj
@@ -36874,23 +36916,23 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 128450,DXB,DXB5008,Class A,AIR CONDITIONING,AIR CONDITIONING - OTHERS,ALARM IN AKRIVIS AC3 NEED TO BE RECTIFY,Nitin Kumar Kanwar Pal Singh,MINOR,05/08/2026,11/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,
 141908,DXB,DXB5008,Class A,AIR CONDITIONING,AIR CONDITIONING - OTHERS,THERMOSTAT INSTALLED,Sachin George Varghese,MINOR,19/09/2026,19/09/2026,Closed,CLOSED_UNIQUE,September-26,September-26,Sachin George Varghese
 47167,DXB,DXB5008,Class A,AWL,AWL BULB FAULTY,AWL STANDBY BULB NOT WORKING (CHECKED FROM PANEL),Sachin George Varghese,MAJOR,05/08/2025,12/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,
-79814,DXB,DXB5008,Class A,BATTERY,AGED BATTERY,"PS1, PS3, PS4, PS5 BATTERIES AGED",Vishnumon Thyagarajan,CRITICAL,06/12/2025,19/09/2026,Closed,CLOSED_UNIQUE,December-25,September-26,
-33335,DXB,DXB5008,Class A,BATTERY,TEMPERATURE SENSOR,"PS1,PS2&PS3 VERTIV BZ11001 PS TEMP SENSOR CABLES NOT FOUND(SETTINGS AND CONFIGURATIONS DONE)",Mohandass Paulraj,CRITICAL,11/06/2025,19/09/2026,Closed,CLOSED_UNIQUE,June-25,September-26,
-141910,DXB,DXB5008,Class A,CIVIL,BOUNDARY WALL PAINT WORK,BOUNDARY WALL HAVE PAINT DAMAGE,Sachin George Varghese,MINOR,19/09/2026,,Open,KEEP_OPEN,September-26,,
-112508,DXB,DXB5008,Class A,CIVIL,CABLE TRAY DAMAGED,cable tray foundation need paint work,Muhammad Altaf Qureshi,MINOR,10/06/2026,,Open,KEEP_OPEN,June-26,,
+79814,DXB,DXB5008,Class A,BATTERY,AGED BATTERY,"PS1, PS3, PS4, PS5 BATTERIES AGED",Vishnumon Thyagarajan,CRITICAL,06/12/2025,01/12/2026,Closed,CLOSED_UNIQUE,December-25,December-26,
+33335,DXB,DXB5008,Class A,BATTERY,TEMPERATURE SENSOR,"PS1,PS2&PS3 VERTIV BZ11001 PS TEMP SENSOR CABLES NOT FOUND(SETTINGS AND CONFIGURATIONS DONE)",Mohandass Paulraj,CRITICAL,11/06/2025,01/12/2026,Closed,CLOSED_UNIQUE,June-25,December-26,
+160001,DXB,DXB5008,Class A,CIVIL,BOUNDARY WALL PAINT WORK,BOUNDARY WALL HAVE PAINT DAMAGE,Sachin George Varghese,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+159991,DXB,DXB5008,Class A,CIVIL,CABLE TRAY DAMAGED,"CABLE TRAY POLE,  HAVE CRACK",Sachin George Varghese,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 112513,DXB,DXB5008,Class A,CIVIL,GENSET CANOPY NEEDS REPAIRING,genset fuel tank need paint work,Muhammad Altaf Qureshi,MAJOR,10/06/2026,,Open,KEEP_OPEN,June-26,,
 91868,DXB,DXB5008,Class A,CIVIL,GUIDE WIRE DAMAGED,BARBERED WIRE RUSTY,Vishnumon Thyagarajan,MINOR,05/02/2026,09/04/2026,Closed,CLOSED_UNIQUE,February-26,April-26,
 112507,DXB,DXB5008,Class A,CIVIL,MAIN GATE FOUNDATION AND STOPPER NEED REPAIRING,main gate foundation need repairing,Muhammad Altaf Qureshi,MAJOR,10/06/2026,,Open,KEEP_OPEN,June-26,,
-112504,DXB,DXB5008,Class A,CIVIL,SHELTER BASE NEEDS REPAIRING,shelter foundation need paint work,Muhammad Altaf Qureshi,MINOR,10/06/2026,,Open,KEEP_OPEN,June-26,,
-141909,DXB,DXB5008,Class A,CIVIL,SHELTER ROOF REPAIR,SHELTER ROOF HAVE RUST,Sachin George Varghese,MAJOR,19/09/2026,,Open,KEEP_OPEN,September-26,,
+159993,DXB,DXB5008,Class A,CIVIL,SHELTER BASE NEEDS REPAIRING,SHELTER FOUNDATION HAVE CRACK,Sachin George Varghese,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+160000,DXB,DXB5008,Class A,CIVIL,SHELTER ROOF REPAIR,SHELTER ROOF HAVE RUST,Sachin George Varghese,MAJOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 141901,DXB,DXB5008,Class A,CIVIL,SHELTER SUNSHADE FOUNDATION NEEDS REPAIRING,CABLE TRAY POLE & SHELTER FOUNDATION HAVE CRACK,Sachin George Varghese,MINOR,19/09/2026,,Open,KEEP_OPEN,September-26,,
 112503,DXB,DXB5008,Class A,CIVIL,SHELTER WALL NEEDS REPAINTING,walls of shelter and roof need paint work,Muhammad Altaf Qureshi,MINOR,10/06/2026,,Open,KEEP_OPEN,June-26,,
-128441,DXB,DXB5008,Class A,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,TOWER FOUNDATION AND SHELTER & CABLE LADDER BASE NEED TO REPAIR,Nitin Kumar Kanwar Pal Singh,MINOR,05/08/2026,,Open,KEEP_OPEN,August-26,,
-141905,DXB,DXB5008,Class A,DC SYSTEM,ADDITIONAL RECTIFIER MODULE,PS1 #4 POWERONE 1NOS MODULE NOT TAKING LOAD NEED TO REPLACE (FMP1648),Sachin George Varghese,MAJOR,19/09/2026,,Open,KEEP_OPEN,September-26,,
+159992,DXB,DXB5008,Class A,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,TOWER FOUNDATION HAVE CRACK,Sachin George Varghese,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+141905,DXB,DXB5008,Class A,DC SYSTEM,ADDITIONAL RECTIFIER MODULE,PS1 #4 POWERONE 1NOS MODULE NOT TAKING LOAD NEED TO REPLACE (FMP1648),Sachin George Varghese,MAJOR,19/09/2026,01/12/2026,Closed,CLOSED_UNIQUE,September-26,December-26,
 128447,DXB,DXB5008,Class A,EXTERNAL ALARMS,LOOPED ALARMS,FIRE ALARM FOUND LOOPED NOW CONNTED PROPERLY,Nitin Kumar Kanwar Pal Singh,CRITICAL,05/08/2026,05/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Nitin Kumar Kanwar Pal Singh
-141911,DXB,DXB5008,Class A,EXTERNAL ALARMS,NOT WORKING,A/C #3 AKRIVIS ALARM NOT REPORTING NEED TO CHECK,Sachin George Varghese,CRITICAL,19/09/2026,24/09/2026,Closed,CLOSED_UNIQUE,September-26,September-26,
+159999,DXB,DXB5008,Class A,EXTERNAL ALARMS,NOT WORKING,A/C #3 AKRIVIS ALARM NOT REPORTING NEED TO CHECK,Sachin George Varghese,CRITICAL,01/12/2026,,Open,KEEP_OPEN,December-26,,
 91870,DXB,DXB5008,Class A,FIRE SYSTEMS,FM200,"FM 200, KILSEN FIRE PANEL FIRE ALARM NOT WORKING, NEED TO CHECK",Vishnumon Thyagarajan,MAJOR,05/02/2026,09/04/2026,Closed,CLOSED_UNIQUE,February-26,April-26,
-128439,DXB,DXB5008,Class A,OTHERS,PLANTATION,SMALL PLANTS AND GARBAGES REMOVED,Nitin Kumar Kanwar Pal Singh,MINOR,05/08/2026,05/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Nitin Kumar Kanwar Pal Singh
+160002,DXB,DXB5008,Class A,OTHERS,PLANTATION,SMALL PLANTS IN COMPOUND REMOVED,Sachin George Varghese,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Sachin George Varghese
 47165,DXB,DXB5008,Class A,SHELTER,INTERNAL LIGHTING BULB FAULTY,1NOS TUBE LIGHT NOT WORKING,Sachin George Varghese,MINOR,05/08/2025,08/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,
 112516,DXB,DXB5008,Class A,SHELTER,SHELTER - OTHERS,roxtec hole refilled,Muhammad Altaf Qureshi,MINOR,10/06/2026,10/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Muhammad Altaf Qureshi
 128448,DXB,DXB5008,Class A,SHELTER,SITE ID DAMAGED,DU STICKER CHANGED ON MAIN GATE,Nitin Kumar Kanwar Pal Singh,MINOR,05/08/2026,05/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Nitin Kumar Kanwar Pal Singh
@@ -41978,8 +42020,8 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 127598,NE,RAK2759,Class A,AIR CONDITIONING,AC FILTER REPLACED,"AC1 BARD 3 AIR FILTER BROKEN, REPLACED",Zafaran Zulfiqar,MAJOR,01/08/2026,01/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Zafaran Zulfiqar
 127599,NE,RAK2759,Class A,AIR CONDITIONING,AC RELAY FAULTY,"AC1 BARD 3 TIMER DALAY FOUND FAULTY, REPLACED",Zafaran Zulfiqar,MAJOR,01/08/2026,01/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Zafaran Zulfiqar
 111567,NE,RAK2759,Class A,AIR CONDITIONING,AIR CONDITIONING - OTHERS,EXTERNAL THERMOSTATE INSTALLED ON AC PANEL,Zafaran Zulfiqar,MINOR,05/06/2026,05/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Zafaran Zulfiqar
-148337,NE,RAK2759,Class A,AIR CONDITIONING,CONTROL PANEL FAULTY,AC CONTROL PANEL DISPLAY HALF WORKING,Zafaran Zulfiqar,CRITICAL,10/10/2026,21/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,SRT Team
-148339,NE,RAK2759,Class A,CIVIL,SHELTER BASE NEEDS REPAIRING,SHELTER AND VERTICAL SUPPORT FOUNDATION HAVE CRACKS,Zafaran Zulfiqar,MINOR,10/10/2026,,Open,KEEP_OPEN,October-26,,
+160043,NE,RAK2759,Class A,AIR CONDITIONING,CONTROL PANEL FAULTY,AC CONTROL PANEL DISPLAY HALF WORKING,Zafaran Zulfiqar,CRITICAL,01/12/2026,,Open,KEEP_OPEN,December-26,,
+160045,NE,RAK2759,Class A,CIVIL,SHELTER BASE NEEDS REPAIRING,SHELTER AND VERTICAL SUPPORT FOUNDATION HAVE CRACKS,Zafaran Zulfiqar,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 101303,NE,RAK2759,Class A,CIVIL,SHELTER WALL NEEDS REPAINTING,SHELTER MINOR RUSTY,Zafaran Zulfiqar,MINOR,20/04/2026,29/05/2026,Closed,CLOSED_UNIQUE,April-26,May-26,
 86864,NE,RAK2759,Class A,FIRE SYSTEMS,FIRE SYSTEMS - OTHERS,FIRE EXTINGUISHER  STECKER INSTALLED,Mohammad Asif,MINOR,12/01/2026,12/01/2026,Closed,CLOSED_UNIQUE,January-26,January-26,Mohammad Asif
 101304,NE,RAK2759,Class A,SHELTER,EXTERNAL LIGHTING BULB FAULTY,"SHELTER EXTERNAL LIGHT FAULTY, REPLACED",Zafaran Zulfiqar,MINOR,20/04/2026,20/04/2026,Closed,CLOSED_UNIQUE,April-26,April-26,Zafaran Zulfiqar
@@ -41992,6 +42034,7 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 111566,NE,RAK2759,Class A,TI,TI - OTHERS,WP CHECKED,Zafaran Zulfiqar,MINOR,05/06/2026,05/06/2026,Closed,CLOSED_UNIQUE,June-26,June-26,Zafaran Zulfiqar
 127596,NE,RAK2759,Class A,TI,TI - OTHERS,WP CHECKED,Zafaran Zulfiqar,MINOR,01/08/2026,01/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Zafaran Zulfiqar
 148336,NE,RAK2759,Class A,TI,TI - OTHERS,WP CHECKED,Zafaran Zulfiqar,MINOR,10/10/2026,10/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Zafaran Zulfiqar
+160042,NE,RAK2759,Class A,TI,TI - OTHERS,WP CHECKED,Zafaran Zulfiqar,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Zafaran Zulfiqar
 85498,NE,RAK2761,Class C,AIR CONDITIONING,LAC SWITCH FAULTY,ACU2 LACK SWICH NEED TO BE REPLACE,Zafaran Zulfiqar,MINOR,07/01/2026,25/02/2026,Closed,CLOSED_UNIQUE,January-26,February-26,
 41211,NE,RAK2761,Class C,CIVIL,SHELTER BASE NEEDS REPAIRING,"SHELTER MINOR RUSTY AND CORNER OPEN, SOME VERTICAL SUPPOERTS FOUNDATION HAVE CRACKS",Zafaran Zulfiqar,MINOR,12/07/2025,08/01/2026,Closed,CLOSED_UNIQUE,July-25,January-26,
 82983,NE,RAK2762,Class C,AIR CONDITIONING,OUTDOOR AC CONDENSER MOTOR FAULTY,ACU #2 CONDENSOR MOTOR FAULTY LIEBERT 5 TON NEED TO REPLACE,Mohammad Asif,MAJOR,22/12/2025,25/02/2026,Closed,CLOSED_UNIQUE,December-25,February-26,
@@ -43775,28 +43818,30 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 20329,NE,RAK5006,Class C,SHELTER,SITE ID DAMAGED,SITE ID REPLACED @ APM30 DOOR,Jagdish Kamboj,MINOR,24/03/2025,24/03/2025,Closed,CLOSED_UNIQUE,March-25,March-25,JAGDISH KAMBOJ
 76254,NE,RAK5006,Class C,TI,TI - OTHERS,WP CHECKED,Zafaran Zulfiqar,MINOR,20/11/2025,20/11/2025,Closed,CLOSED_UNIQUE,November-25,November-25,Zafaran Zulfiqar
 127593,NE,RAK6001,Class A,AIR CONDITIONING,AC FILTER REPLACED,AC 4 BARD 3T AIR FILTER CHANGED,Zafaran Zulfiqar,MAJOR,01/08/2026,01/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Zafaran Zulfiqar
+160041,NE,RAK6001,Class A,AIR CONDITIONING,AC GAS REFILLING,"AC # 4 BARD 3T GAS PRESSURE FOUND 35 PSI, TOP UP THE GAS",Zafaran Zulfiqar,MAJOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Zafaran Zulfiqar
 80412,NE,RAK6001,Class A,AIR CONDITIONING,AC LEAKAGE,"AC2 GAS LEAKGE IN PIN WALL, CHANGE THE WALL AND REFILL THE GAS",Zafaran Zulfiqar,CRITICAL,08/12/2025,08/12/2025,Closed,CLOSED_UNIQUE,December-25,December-25,Zafaran Zulfiqar
-127592,NE,RAK6001,Class A,AIR CONDITIONING,OUTDOOR AC CONDENSER MOTOR FAULTY,"AC2 AND AC4 SIDE GRILLS WAS BROKEN, CHANGED",Zafaran Zulfiqar,CRITICAL,01/08/2026,01/08/2026,Closed,CLOSED_UNIQUE,August-26,August-26,Zafaran Zulfiqar
+160038,NE,RAK6001,Class A,AIR CONDITIONING,OUTDOOR AC CONDENSER MOTOR FAULTY,"ACU # 3 AKRIVIS CONDESOR FAN MOTOR FOUND STUCK DUE TO SCREWS ARE MISSING, NEEDS TO REMOVE OLD SCREW AND FIX PROPER. ",Zafaran Zulfiqar,CRITICAL,01/12/2026,,Open,KEEP_OPEN,December-26,,
 127590,NE,RAK6001,Class A,AWL,AWL BULB FAULTY,"AWL MAIN TOP LAMP NOT WORKING, NEED TO RECTIFIEY",Zafaran Zulfiqar,MAJOR,01/08/2026,05/09/2026,Closed,CLOSED_UNIQUE,August-26,September-26,
 80407,NE,RAK6001,Class A,BATTERY,AGED BATTERY,ALL DC PS BATTERYS ARE AGED,Zafaran Zulfiqar,CRITICAL,08/12/2025,09/02/2026,Closed,CLOSED_UNIQUE,December-25,February-26,
 33231,NE,RAK6001,Class A,BATTERY,TEMPERATURE SENSOR,"PS1 ,2 ,3 TEMPRATURE NOT CHECKED DUE TO PS DISPLAYS FAULTY",Zafaran Zulfiqar,CRITICAL,10/06/2025,01/06/2026,Closed,CLOSED_UNIQUE,June-25,June-26,
 80413,NE,RAK6001,Class A,BATTERY,WEAK BATTERY,PS4 BATTERY STRING # 1 BATTERY # 1 AND STRING # 2 BATTERY # 3 ARE WEAK,Zafaran Zulfiqar,CRITICAL,08/12/2025,09/02/2026,Closed,CLOSED_UNIQUE,December-25,February-26,
-146669,NE,RAK6001,Class A,CIVIL,BOUNDARY WALL PAINT WORK,"BOUNDRY WALL PAINT DAMAGE AND MINOR CRACKS, NEED TO REPAINT",Zafaran Zulfiqar,MINOR,03/10/2026,,Open,KEEP_OPEN,October-26,,
-146674,NE,RAK6001,Class A,CIVIL,CABLE TRAY DAMAGED,VERTIV PS CABLE TRAY NEED TO FIX PROPER,Zafaran Zulfiqar,MINOR,03/10/2026,,Open,KEEP_OPEN,October-26,,
+160027,NE,RAK6001,Class A,CIVIL,BOUNDARY WALL PAINT WORK,"BOUNDRY WALL PAINT DAMAGE AND MINOR CRACKS, NEED TO REPAINT",Zafaran Zulfiqar,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+160032,NE,RAK6001,Class A,CIVIL,CABLE TRAY DAMAGED,VERTIV PS CABLE TRAY NEED TO FIX PROPER,Zafaran Zulfiqar,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 9937,NE,RAK6001,Class A,CIVIL,CIVIL - OTHERS,VERTIV CABINET CABLE ENTRY CLOSED PROPERLY WITH FOAM,Sadam Hussain,MINOR,10/01/2025,10/01/2025,Closed,CLOSED_UNIQUE,January-25,January-25,Sadam Hussain
-146675,NE,RAK6001,Class A,CIVIL,GUIDE WIRE DAMAGED,"BARBREAD WIRE CUT NEED TO FIX, BRICIKS (INTER LOCK ) KEEPT WITH BOUNDRY WALL OUT SIDE,NEEDS TO REMOVE,RH ON BOUNDRY WALL TREE BRANCHES HANGING (LOCAL SHAIKH NOT ALLOWED TO CUT)",Zafaran Zulfiqar,MINOR,03/10/2026,,Open,KEEP_OPEN,October-26,,
-146665,NE,RAK6001,Class A,CIVIL,MAIN GATE IS RUSTED AND NEEDS REPAINTING,"MAIN GATE IS RUSTY IN SIDE AND FOUNDATION MINOR DAMAGE, NEED TO REPAINT",Zafaran Zulfiqar,MINOR,03/10/2026,,Open,KEEP_OPEN,October-26,,
-127591,NE,RAK6001,Class A,CIVIL,SHELTER FLOOR NEEDS REPAIRING,"SHELTER FLOOR TIE IS NOT IN LAVEL, NEEDS TO FIX ",Zafaran Zulfiqar,MINOR,01/08/2026,,Open,KEEP_OPEN,August-26,,
-146670,NE,RAK6001,Class A,CIVIL,SHELTER WALL NEEDS REPAINTING,"SHELTER MINOR RUSTY, JOINTS AND CORNER OPEN AND WATER LEAKGE MARKS IN SHELTER, NEED TO REPAIR IN AND OUT SIDE",Zafaran Zulfiqar,MINOR,03/10/2026,,Open,KEEP_OPEN,October-26,,
-127579,NE,RAK6001,Class A,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,TOWER MINOR PAINT DAMAGE AND FOUNDATION HAVE MINOR CRACKS,Zafaran Zulfiqar,MINOR,01/08/2026,,Open,KEEP_OPEN,August-26,,
+160033,NE,RAK6001,Class A,CIVIL,GUIDE WIRE DAMAGED,"BARBREAD WIRE CUT NEED TO FIX, BRICIKS (INTER LOCK ) KEEPT WITH BOUNDRY WALL OUT SIDE,NEEDS TO REMOVE,RH ON BOUNDRY WALL TREE BRANCHES HANGING (LOCAL SHAIKH NOT ALLOWED TO CUT)",Zafaran Zulfiqar,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+160023,NE,RAK6001,Class A,CIVIL,MAIN GATE IS RUSTED AND NEEDS REPAINTING,"MAIN GATE IS RUSTY IN SIDE AND FOUNDATION DAMAGE, NEED TO REPAINT AND REPAIR",Zafaran Zulfiqar,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+160039,NE,RAK6001,Class A,CIVIL,SHELTER FLOOR NEEDS REPAIRING,"SHELTER FLOOR TIELE IS OPEN,NEED TO REPAIR",Zafaran Zulfiqar,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+160028,NE,RAK6001,Class A,CIVIL,SHELTER WALL NEEDS REPAINTING,"SHELTER MINOR RUSTY, JOINTS AND CORNER OPEN AND WATER LEAKGE MARKS IN SHELTER, NEED TO REPAIR IN AND OUT SIDE",Zafaran Zulfiqar,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
+160025,NE,RAK6001,Class A,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,TOWER MINOR PAINT DAMAGE AND FOUNDATION HAVE MINOR CRACKS,Zafaran Zulfiqar,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 146667,NE,RAK6001,Class A,CIVIL,TOWER STRUCTURE PAINT IS EXFOLIATED,TOWER MINOR PAINT DAMAGE AND FOUNDATION HAVE MINOR CRACKS,Zafaran Zulfiqar,MINOR,03/10/2026,,Open,KEEP_OPEN,October-26,,
-146673,NE,RAK6001,Class A,EXTERNAL ALARMS,NOT WORKING,PS4 VERTIV MODULE FAIL ALARM RELAY NOT WORKING IN ALARM BOARD,Zafaran Zulfiqar,CRITICAL,03/10/2026,21/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,SRT Team
+160031,NE,RAK6001,Class A,EXTERNAL ALARMS,NOT WORKING,"PS4 VERTIV MODULE FAIL ALARM RELAY NOT WORKING IN ALARM BOARD, ALARM FOUND LOOPE",Zafaran Zulfiqar,CRITICAL,01/12/2026,,Open,KEEP_OPEN,December-26,,
 48099,NE,RAK6001,Class A,MDB,MDB - OTHERS,"ATS PANEL DISPLAY IS BALCK DUE TO SUN LIGHT, NEED TO CHECK",Zafaran Zulfiqar,MINOR,08/08/2025,22/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,
 64555,NE,RAK6001,Class A,MDB,MDB - OTHERS,"ATS PANEL DISPLAY IS BALCK DUE TO SUN LIGHT, NEED TO CHECK",Zafaran Zulfiqar,MINOR,03/10/2025,12/02/2026,Closed,CLOSED_UNIQUE,October-25,February-26,
 98690,NE,RAK6001,Class A,MDB,MDB - OTHERS,"ATS PANEL DISPLAY IS BALCK DUE TO SUN LIGHT, NEED TO CHECK",Zafaran Zulfiqar,MINOR,07/04/2026,01/06/2026,Closed,CLOSED_UNIQUE,April-26,June-26,
-146677,NE,RAK6001,Class A,OTHERS,PLANTATION,PLANTS AND GARBAGE REMOVED IN TO YARD,Zafaran Zulfiqar,MINOR,03/10/2026,03/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,Zafaran Zulfiqar
+160040,NE,RAK6001,Class A,MDB,MDB - OTHERS,HAZARD STICKER INSTALLED ON ATS CABINET,Zafaran Zulfiqar,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Zafaran Zulfiqar
+160035,NE,RAK6001,Class A,OTHERS,PLANTATION,ALL PLANTS AND GARBAGE REMOVED IN TO YARD,Zafaran Zulfiqar,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Zafaran Zulfiqar
 98687,NE,RAK6001,Class A,SHELTER,EXTERNAL LIGHTING BULB FAULTY,"SHELTER EXTERNAL LIGHT FAULTY, REPLACED",Zafaran Zulfiqar,MINOR,07/04/2026,07/04/2026,Closed,CLOSED_UNIQUE,April-26,April-26,Zafaran Zulfiqar
-146678,NE,RAK6001,Class A,SHELTER,INTERNAL LIGHTING BULB FAULTY,"SHELTER INTERNAL LIGHT IS DAMAGE,FIXED WITH CABLE TIE, NEEDS TO CHANGE",Zafaran Zulfiqar,MINOR,03/10/2026,21/10/2026,Closed,CLOSED_UNIQUE,October-26,October-26,SRT Team
+160036,NE,RAK6001,Class A,SHELTER,INTERNAL LIGHTING BULB FAULTY,"SHELTER INTERNAL LIGHT IS DAMAGE,FIXED WITH CABLE TIE, NEEDS TO CHANGE",Zafaran Zulfiqar,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 98692,NE,RAK6001,Class A,SHELTER,SITE ID DAMAGED,DU ID STICKER REPLACED ON SHELTER,Zafaran Zulfiqar,MINOR,07/04/2026,07/04/2026,Closed,CLOSED_UNIQUE,April-26,April-26,Zafaran Zulfiqar
 9936,NE,RAK6001,Class A,TI,TI - OTHERS,RTN FAN CEANED,Sadam Hussain,MINOR,10/01/2025,10/01/2025,Closed,CLOSED_UNIQUE,January-25,January-25,Sadam Hussain
 40552,NE,RAK6311,Class C,CIVIL,TOWER FOUNDATION PAINT IS EXFOLIATED,TOWER FOUNDATION HAVE MINOR CRACKS AND PAINT DAMAGE,Zafaran Zulfiqar,MINOR,10/07/2025,,Open,KEEP_OPEN,July-25,,
@@ -43969,6 +44014,7 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 40389,NE,SHJ0142,Class C,AIR CONDITIONING,AC GAS REFILLING,A/C GAS LOW REFILLED,Mohammad Asif,MINOR,10/07/2025,10/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,Mohammad Asif
 40388,NE,SHJ0142,Class C,AIR CONDITIONING,CONTROL PANEL FAULTY,A/C EMJOI INDOOR UNIT PCB NOT WORKING PROPER NEED TO CHERCK,Mohammad Asif,MAJOR,10/07/2025,15/07/2025,Closed,CLOSED_UNIQUE,July-25,July-25,SRT Team
 101618,NE,SHJ0143,Class C,AIR CONDITIONING,AC NOT COOLING,MAIN POWER CABLE 3CORE WIRE NEED TO BE REPLACE,Mohammad Noman,MAJOR,21/04/2026,15/05/2026,Closed,CLOSED_UNIQUE,April-26,May-26,
+159838,NE,SHJ0143,Class C,AIR CONDITIONING,AIR CONDITIONING - OTHERS,A/C POWER CABLE DISCONNECTED NEED TO BE CHECK,Mohammad Faiyaz Alam,MINOR,01/12/2026,,Open,KEEP_OPEN,December-26,,
 52954,NE,SHJ0143,Class C,AIR CONDITIONING,AIR CONDITIONING - OTHERS,"AC PIPE INSULATION DAMAGE, CONDENSATION WATER LEAKING- NEED TO REPLACE INSULATION, REQUESTED BY BLGD MANAGEMENT",Hansaka Chathuranga At,MINOR,26/08/2025,10/04/2026,Closed,CLOSED_UNIQUE,August-25,April-26,
 52953,NE,SHJ0143,Class C,TI,TI - OTHERS,BBU FAN CLEAN,Hansaka Chathuranga At,MINOR,26/08/2025,26/08/2025,Closed,CLOSED_UNIQUE,August-25,August-25,Hansaka Chathuranga At
 67657,NE,SHJ0144,Class C,AIR CONDITIONING,AC GAS REFILLING,GAS REFILL,Hansaka Chathuranga At,MINOR,15/10/2025,15/10/2025,Closed,CLOSED_UNIQUE,October-25,October-25,Hansaka Chathuranga At
@@ -44436,6 +44482,7 @@ Rectifier2 String1 Cell#1 Cell#2 and String 3 Cell#3 Batteries weak",Prabat Ku
 141154,NE,SHJ1780,Class C,DC SYSTEM,DC SYSTEM - OTHERS,HUAWEI PS AND BTS CABLE ENTRY FOAM PASTED,Muhammad Faiyaz Alam,MINOR,15/09/2026,15/09/2026,Closed,CLOSED_UNIQUE,September-26,September-26,Muhammad Faiyaz Alam
 141153,NE,SHJ1780,Class C,OTHERS,OTHERS,DU ID STRIKER PLACED,Muhammad Faiyaz Alam,MINOR,15/09/2026,15/09/2026,Closed,CLOSED_UNIQUE,September-26,September-26,Muhammad Faiyaz Alam
 142470,NE,SHJ1823,Class C,OTHERS,OTHERS,DU ID PLACED AT HUAWEI PS RACK,Faiyaz Alam,MINOR,19/09/2026,19/09/2026,Closed,CLOSED_UNIQUE,September-26,September-26,Faiyaz Alam
+159837,NE,SHJ1833,Class C,OTHERS,OTHERS,DU ID PLAECE AT HUAWEI PS RACK,Mohammad Faiyaz Alam,MINOR,01/12/2026,01/12/2026,Closed,CLOSED_UNIQUE,December-26,December-26,Mohammad Faiyaz Alam
 141182,NE,SHJ1981,Class C,OTHERS,OTHERS,DU ID PLACED AT HUAWEI PS RACK,Muhammad Faiyaz Alam,MINOR,18/09/2026,18/09/2026,Closed,CLOSED_UNIQUE,September-26,September-26,Muhammad Faiyaz Alam
 141183,NE,SHJ1981,Class C,OTHERS,OTHERS,BTS CABINET CABLE ENTRY FOAM PASTED,Muhammad Faiyaz Alam,MINOR,18/09/2026,18/09/2026,Closed,CLOSED_UNIQUE,September-26,September-26,Muhammad Faiyaz Alam
 159347,NE,SHJ1998,Class C,BATTERY,TEMPERATURE SENSOR,Huawei battery temp.sensor not accessable,Jay Puzon Tadina,MAJOR,28/11/2026,,Open,KEEP_OPEN,November-26,,
